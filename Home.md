@@ -4,3 +4,4 @@ The Wiki is used for documenting purely development related topics. It is the pl
 
 ## Important Links
 [[Release Checklist]]
+[[Feature Ideas]]
