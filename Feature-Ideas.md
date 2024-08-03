@@ -3,6 +3,8 @@
 Those are features to be targeted in the next release(s).
 
 * Store efinity tutorial projets (allows building from command-line)
+* Add NVC simulator compatibility (PR existing - contributed)
+* Modelsim tool integration (vcom script, script to add files to modelsim project)
 
 # Ideas
 
@@ -14,6 +16,7 @@ Those are features to be targeted in the next release(s).
 * PWM (symmetric/asymmetric, supporting synchronous current measurement)
 * Packet FIFO (allow drop on write, skip/repeat on read)
 * Hash Map
+* Gearbox (N:M not N:1 or 1:N with changes)
 
 ## Tooling/Infrastructure
 
