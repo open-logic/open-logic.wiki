@@ -6,6 +6,7 @@ Those are features to be targeted in the next release(s).
 * [x] Add NVC simulator compatibility (PR existing - contributed)
 * [x] Modelsim tool integration (vcom script, script to add files to modelsim project)
 * [ ] Add "Full CI" action (doing GHDL + NVC, later on also vivado compilations and the like)
+* [ ] Integrate linting (contribution ongoing)
 
 # Ideas
 
