@@ -3,8 +3,8 @@
 Those are features to be targeted in the next release(s).
 
 * [ ] Store efinity tutorial projets (allows building from command-line)
-* [ ] Add NVC simulator compatibility (PR existing - contributed)
-* [ ] Modelsim tool integration (vcom script, script to add files to modelsim project)
+* [x] Add NVC simulator compatibility (PR existing - contributed)
+* [x] Modelsim tool integration (vcom script, script to add files to modelsim project)
 
 # Ideas
 
