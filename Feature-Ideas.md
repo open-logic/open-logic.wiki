@@ -7,6 +7,11 @@ Those are features to be targeted in the next release(s).
 * [x] Modelsim tool integration (vcom script, script to add files to modelsim project)
 * [ ] Add "Full CI" action (doing GHDL + NVC, later on also vivado compilations and the like)
 * [ ] Integrate linting (contribution ongoing)
+* [ ] Make all code VHDL 2008 
+  - [ ] use "all" keyword for sensitivity lists
+  - [ ] Document VHDL 2008 (tool settings required)
+  - [ ] Re-add array of unconstrainted std_logic_vectors
+  - [ ] Change tool integrations to use VHDL 2008
 
 # Ideas
 
