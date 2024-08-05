@@ -12,6 +12,7 @@ Those are features to be targeted in the next release(s).
   - [ ] Document VHDL 2008 (tool settings required)
   - [ ] Re-add array of unconstrainted std_logic_vectors
   - [ ] Change tool integrations to use VHDL 2008
+* [ ] Doc: No AXI infrastructure, use hdl-modules for this. Link to PoC and SURF
 
 # Ideas
 
@@ -22,6 +23,8 @@ Those are features to be targeted in the next release(s).
   * Shall it be sync (AXI / user clock the same) or async (different clocks)?
 * PWM (symmetric/asymmetric, supporting synchronous current measurement)
 * Packet FIFO (allow drop on write, skip/repeat on read)
+* Stream Merge
+* Stream Split
 * Hash Map
 * Gearbox (N:M not N:1 or 1:N with changes)
 
