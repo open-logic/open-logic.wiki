@@ -6,7 +6,7 @@ Those are features to be targeted in the next release(s).
 * [ ] Add lattice Tutorial
 * [x] Add NVC simulator compatibility (PR existing - contributed)
 * [x] Modelsim tool integration (vcom script, script to add files to modelsim project)
-* [ ] Add "Full CI" action (doing GHDL + NVC, later on also vivado compilations and the like)
+* [x] Add "Full CI" action (doing GHDL + NVC, later on also vivado compilations and the like)
 * [ ] Integrate linting (contribution ongoing)
 * [ ] Make all code VHDL 2008 
   - [ ] use "all" keyword for sensitivity lists
