@@ -8,7 +8,7 @@ Those are features to be targeted in the next release(s).
 * [x] Modelsim tool integration (vcom script, script to add files to modelsim project)
 * [x] Add "Full CI" action (doing GHDL + NVC, later on also vivado compilations and the like)
 * [ ] Integrate linting (contribution ongoing)
-* [ ] Doc: No AXI infrastructure, use hdl-modules for this. Link to PoC and SURF
+* [x] Doc: No AXI infrastructure, use hdl-modules for this. Link to PoC and SURF
 
 # Ideas
 
