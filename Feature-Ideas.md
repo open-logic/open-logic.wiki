@@ -3,7 +3,7 @@
 Those are features to be targeted in the next release(s).
 
 * [ ] Store efinity tutorial projets (allows building from command-line)
-* [ ] Add lattice Tutorial
+
 * [x] Add NVC simulator compatibility (PR existing - contributed)
 * [x] Modelsim tool integration (vcom script, script to add files to modelsim project)
 * [x] Add "Full CI" action (doing GHDL + NVC, later on also vivado compilations and the like)
@@ -23,9 +23,11 @@ Those are features to be targeted in the next release(s).
 * Stream Split
 * Hash Map
 * Gearbox (N:M not N:1 or 1:N with changes)
+* CAM (Content Addressed Memory)
 
 ## Tooling/Infrastructure
 
+* Add lattice iCE40 Tutorial (when Lattice provided free license)
 * Dedicated runner PC
   * Allows fixed installation of Vivado/Quartus/Efinity/Modelsim
 * Test synthesis for each entity [bloked: runner PC] 
