@@ -2,8 +2,7 @@
 
 Those are features to be targeted in the next release(s).
 
-* [ ] Store efinity tutorial projets (allows building from command-line)
-
+* [x] Store efinity tutorial projets (allows building from command-line)
 * [x] Add NVC simulator compatibility (PR existing - contributed)
 * [x] Modelsim tool integration (vcom script, script to add files to modelsim project)
 * [x] Add "Full CI" action (doing GHDL + NVC, later on also vivado compilations and the like)
