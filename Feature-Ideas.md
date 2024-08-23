@@ -8,6 +8,7 @@ Those are features to be targeted in the next release(s).
 * [x] Add "Full CI" action (doing GHDL + NVC, later on also vivado compilations and the like)
 * [ ] Integrate linting (contribution ongoing)
 * [x] Doc: No AXI infrastructure, use hdl-modules for this. Link to PoC and SURF
+* [ ] Packet FIFO (allow drop on write, skip/repeat on read)
 
 # Ideas
 
@@ -17,7 +18,6 @@ Those are features to be targeted in the next release(s).
 * Fully AXI slave 
   * Shall it be sync (AXI / user clock the same) or async (different clocks)?
 * PWM (symmetric/asymmetric, supporting synchronous current measurement)
-* Packet FIFO (allow drop on write, skip/repeat on read)
 * Stream Merge
 * Stream Split
 * Hash Map
