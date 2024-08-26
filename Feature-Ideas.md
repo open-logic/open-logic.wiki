@@ -9,6 +9,7 @@ Those are features to be targeted in the next release(s).
 * [ ] Integrate linting (contribution ongoing)
 * [x] Doc: No AXI infrastructure, use hdl-modules for this. Link to PoC and SURF
 * [ ] Packet FIFO (allow drop on write, skip/repeat on read)
+* [x] SPI Slave
 
 # Ideas
 
