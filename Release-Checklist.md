@@ -20,6 +20,6 @@
     * Create new fusesoc dir and add open-logic
     * [ ] fusesoc run --tool vivado --target zybo_z7 open-logic:tutorials:vivado_tutorial:2.1.0
     * [ ] fusesoc run --tool quartus --target de0_cv open-logic:tutorials:quartus_tutorial:2.1.0
-* [ ] Create release (on github, from tag)
 * [ ] Update badges (includes a coverage simulation) - on the tagged commit
+* [ ] Create release (on github, from tag)
 * [ ] Update fusesoc library (https://github.com/fusesoc/fusesoc-cores)
