@@ -2,15 +2,11 @@
 
 Those are features to be targeted in the next release(s).
 
-* [x] Store efinity tutorial projets (allows building from command-line)
-* [x] Add NVC simulator compatibility (PR existing - contributed)
-* [x] Modelsim tool integration (vcom script, script to add files to modelsim project)
-* [x] Add "Full CI" action (doing GHDL + NVC, later on also vivado compilations and the like)
 * [ ] Integrate linting (contribution ongoing)
-* [x] Doc: No AXI infrastructure, use hdl-modules for this. Link to PoC and SURF
+  * Option 1: VSG 
+  * Option 2: Linty
 * [ ] Packet FIFO (allow drop on write, skip/repeat on read)
-* [x] SPI Slave
-* [x] Handshake clock-crossing
+* [ ] spi-slave to AXIlite-master bridge
 
 # Ideas
 
