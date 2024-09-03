@@ -38,6 +38,9 @@ Those are features to be targeted in the next release(s).
   - Document VHDL 2008 (tool settings required)
   - Re-add array of unconstrainted std_logic_vectors
   - Change tool integrations to use VHDL 2008
+* Linting with Linty
+  * How to configure coding style?
+  * How to call it from CI flows?
 
 
 ## Marketing
