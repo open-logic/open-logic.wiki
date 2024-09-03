@@ -7,6 +7,9 @@ Those are features to be targeted in the next release(s).
   * Option 2: Linty
 * [ ] Packet FIFO (allow drop on write, skip/repeat on read)
 * [ ] spi-slave to AXIlite-master bridge
+* [ ] Add lattice iCE40 Tutorial (when Lattice provided free license)
+* [ ] Link to youtube in doc
+* [ ] Video "how to contribute"
 
 # Ideas
 
@@ -24,7 +27,6 @@ Those are features to be targeted in the next release(s).
 
 ## Tooling/Infrastructure
 
-* Add lattice iCE40 Tutorial (when Lattice provided free license)
 * Dedicated runner PC
   * Allows fixed installation of Vivado/Quartus/Efinity/Modelsim
 * Test synthesis for each entity [bloked: runner PC] 
@@ -41,7 +43,7 @@ Those are features to be targeted in the next release(s).
 
 ## Marketing
 
-* Introductory Video
 * Educational videos on different topics
 * Blog articles 
+* Video "which clock crossing to use"
 
