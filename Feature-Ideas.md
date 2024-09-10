@@ -39,6 +39,7 @@ Those are features to be targeted in the next release(s).
 * Linting with Linty
   * How to configure coding style?
   * How to call it from CI flows?
+* Replace to01() from olo_base_pkg_logic by to_01() from ieee.numeric_std
 
 
 ## Marketing
