@@ -6,6 +6,7 @@ Those are features to be targeted in the next release(s).
   * Option 1: VSG 
   * Option 2: Linty
 * [ ] Packet FIFO (allow drop on write, skip/repeat on read)
+* [ ] CAM (Content Addressed Memory)
 * [ ] spi-slave to AXIlite-master bridge
 * [ ] Add lattice iCE40 Tutorial (when Lattice provided free license)
 * [ ] Link to youtube in doc
@@ -23,7 +24,6 @@ Those are features to be targeted in the next release(s).
 * Stream Split
 * Hash Map
 * Gearbox (N:M not N:1 or 1:N with changes)
-* CAM (Content Addressed Memory)
 
 ## Tooling/Infrastructure
 
