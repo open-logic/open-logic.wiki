@@ -9,7 +9,7 @@ Those are features to be targeted in the next release(s).
 * [ ] CAM (Content Addressed Memory)
 * [ ] spi-slave to AXIlite-master bridge
 * [ ] Add lattice iCE40 Tutorial (when Lattice provided free license)
-* [ ] Link to youtube in doc
+* [x] Link to youtube in doc
 * [ ] Video "how to contribute"
 
 # Ideas
