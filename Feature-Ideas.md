@@ -5,7 +5,7 @@ Those are features to be targeted in the next release(s).
 * [ ] Integrate linting (contribution ongoing)
   * Option 1: VSG 
   * Option 2: Linty
-* [ ] Packet FIFO (allow drop on write, skip/repeat on read)
+* [x] Packet FIFO (allow drop on write, skip/repeat on read)
 * [ ] CAM (Content Addressed Memory)
 * [ ] spi-slave to AXIlite-master bridge
 * [ ] Add lattice iCE40 Tutorial (when Lattice provided free license)
@@ -27,6 +27,8 @@ Those are features to be targeted in the next release(s).
 
 ## Tooling/Infrastructure
 
+* Use other Publish Test Results Action
+  * The current one does overwrite results from nvc with ghdl results
 * Dedicated runner PC
   * Allows fixed installation of Vivado/Quartus/Efinity/Modelsim
 * Test synthesis for each entity [bloked: runner PC] 
