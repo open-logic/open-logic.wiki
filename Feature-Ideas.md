@@ -7,6 +7,7 @@ Those are features to be targeted in the next release(s).
   * Option 2: Linty
 * [ ] Add lattice iCE40/Yosys Tutorial (if the tools behaves reasonable)
 * [ ] Add Microchip/Libero Tutorial (if the tool behaves resonable)
+* [ ] Add Orbit Package Manager?
 * [ ] Clock Crossing Video
 * [ ] CRC function
 * [ ] CRC entity
