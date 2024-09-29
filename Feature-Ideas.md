@@ -5,13 +5,11 @@ Those are features to be targeted in the next release(s).
 * [ ] Integrate linting (contribution ongoing)
   * Option 1: VSG 
   * Option 2: Linty
-* [x] Packet FIFO (allow drop on write, skip/repeat on read)
-* [x] CAM (Content Addressed Memory)
-* [x] Add Synplify Pro attributes
-* [ ] Add lattice iCE40 Tutorial (when Lattice provided free license)
-* [x] Link to youtube in doc
-* [x] UART
-* [x] Video "how to contribute"
+* [ ] Add lattice iCE40/Yosys Tutorial (if the tools behaves reasonable)
+* [ ] Add Microchip/Libero Tutorial (if the tool behaves resonable)
+* [ ] Clock Crossing Video
+* [ ] CRC function
+* [ ] CRC entity
 
 # Ideas
 
@@ -23,7 +21,7 @@ Those are features to be targeted in the next release(s).
 * PWM (symmetric/asymmetric, supporting synchronous current measurement)
 * Stream Merge
 * Stream Split
-* Hash Map
+* Hash table
 * Gearbox (N:M not N:1 or 1:N with changes)
 * SImplified CAM (allowing to clear an address and read an address)
 * spi-slave to AXIlite-master bridge
@@ -41,9 +39,6 @@ Those are features to be targeted in the next release(s).
   - Document VHDL 2008 (tool settings required)
   - Re-add array of unconstrainted std_logic_vectors
   - Change tool integrations to use VHDL 2008
-* Linting with Linty
-  * How to configure coding style?
-  * How to call it from CI flows?
 * Replace to01() from olo_base_pkg_logic by to_01() from ieee.numeric_std
 * Tool update
   * Newest VUnit/GHDL/NVC/...
