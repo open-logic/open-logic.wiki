@@ -18,6 +18,7 @@
 * [ ] Set Tag *x.y.z*
 * [ ] Test fusesoc build 
     * Create new fusesoc dir and add open-logic
+    * [ ] fusesoc library add open-logic https://github.com/open-logic/open-logic
     * [ ] fusesoc run --tool vivado --target zybo_z7 open-logic:tutorials:vivado_tutorial:2.1.0
     * [ ] fusesoc run --tool quartus --target de0_cv open-logic:tutorials:quartus_tutorial:2.1.0
 * [ ] Update badges (includes a coverage simulation) - on the tagged commit
