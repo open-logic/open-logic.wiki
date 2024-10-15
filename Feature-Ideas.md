@@ -2,13 +2,13 @@
 
 Those are features to be targeted in the next release(s).
 
-* [ ] Integrate linting (contribution ongoing)
-  * Option 1: VSG 
-  * Option 2: Linty
+* [x] Integrate VSG Linting
 * [ ] Add lattice iCE40/Yosys Tutorial (if the tools behaves reasonable)
 * [ ] Add Microchip/Libero Tutorial (if the tool behaves resonable)
 * [ ] Add Orbit Package Manager?
 * [ ] Clock Crossing Video
+* [x] Integration of VUnit and VSG with VSCode
+* [ ] Environment setup video
 * [ ] CRC function
 * [ ] CRC entity
 
