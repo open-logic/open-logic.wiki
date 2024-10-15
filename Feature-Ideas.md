@@ -6,6 +6,7 @@ Those are features to be targeted in the next release(s).
 * [ ] Add lattice iCE40/Yosys Tutorial (if the tools behaves reasonable)
 * [ ] Add Microchip/Libero Tutorial (if the tool behaves resonable)
 * [ ] Add Orbit Package Manager?
+* [ ] Modify Clock Crossings to allow for 2-4 sync stages (configurable)
 * [ ] Clock Crossing Video
 * [x] Integration of VUnit and VSG with VSCode
 * [ ] Environment setup video
@@ -29,8 +30,6 @@ Those are features to be targeted in the next release(s).
 
 ## Tooling/Infrastructure
 
-* Use other Publish Test Results Action
-  * The current one does overwrite results from nvc with ghdl results
 * Dedicated runner PC
   * Allows fixed installation of Vivado/Quartus/Efinity/Modelsim
 * Test synthesis for each entity [bloked: runner PC] 
@@ -51,5 +50,4 @@ Those are features to be targeted in the next release(s).
 
 * Educational videos on different topics
 * Blog articles 
-* Video "which clock crossing to use"
 
