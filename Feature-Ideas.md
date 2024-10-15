@@ -30,6 +30,9 @@ Those are features to be targeted in the next release(s).
 
 ## Tooling/Infrastructure
 
+* Optimize linting severity
+  * Warning where applicable 
+  * Treat warnings as errors in CI
 * Dedicated runner PC
   * Allows fixed installation of Vivado/Quartus/Efinity/Modelsim
 * Test synthesis for each entity [bloked: runner PC] 
