@@ -5,12 +5,10 @@ Those are features to be targeted in the next release(s).
 * [x] Integrate VSG Linting
 * [ ] Add lattice iCE40/Yosys Tutorial (if the tools behaves reasonable)
 * [x] Add Microchip/Libero Tutorial (if the tool behaves resonable)
-* [ ] Add Orbit Package Manager?
 * [x] Modify Clock Crossings to allow for 2-4 sync stages (configurable)
 * [x] Clock Crossing Video (created but not published yet)
 * [x] Integration of VUnit and VSG with VSCode
 * [ ] Environment setup video
-* [ ] Optimize Clock-Crossing latency (make output reg in olo_base_cc_pulse optional)
 * [ ] CRC function
 * [ ] CRC entity
 
@@ -30,7 +28,8 @@ Those are features to be targeted in the next release(s).
 * spi-slave to AXIlite-master bridge
 
 ## Tooling/Infrastructure
-
+* Add Orbit Package Manager
+  * Only once there are signs of a real userbase
 * Optimize linting severity
   * Warning where applicable 
   * Treat warnings as errors in CI
