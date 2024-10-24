@@ -11,6 +11,8 @@
   * [ ] Efinix Verilog
   * [ ] Questa VHDL
   * [ ] Questa Verilog
+  * [ ] Libero VHDL
+  * [ ] Libero Verilog
 * [ ] Update release notes
 * [ ] Update Fusesoc Corefiles (run tools/fusesoc/UpdateCoreFiles.py --version x.y.z)
 * [ ] Push (commit message: DOC: update files for release)
