@@ -4,12 +4,13 @@ Those are features to be targeted in the next release(s).
 
 * [x] Integrate VSG Linting
 * [ ] Add lattice iCE40/Yosys Tutorial (if the tools behaves reasonable)
-* [ ] Add Microchip/Libero Tutorial (if the tool behaves resonable)
+* [x] Add Microchip/Libero Tutorial (if the tool behaves resonable)
 * [ ] Add Orbit Package Manager?
 * [x] Modify Clock Crossings to allow for 2-4 sync stages (configurable)
 * [x] Clock Crossing Video (created but not published yet)
 * [x] Integration of VUnit and VSG with VSCode
 * [ ] Environment setup video
+* [ ] Optimize Clock-Crossing latency (make output reg in olo_base_cc_pulse optional)
 * [ ] CRC function
 * [ ] CRC entity
 
