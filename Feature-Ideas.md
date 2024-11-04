@@ -2,12 +2,7 @@
 
 Those are features to be targeted in the next release(s).
 
-* [x] Integrate VSG Linting
-* [ ] Add lattice iCE40/Yosys Tutorial (if the tools behaves reasonable)
-* [x] Add Microchip/Libero Tutorial (if the tool behaves resonable)
-* [x] Modify Clock Crossings to allow for 2-4 sync stages (configurable)
-* [x] Clock Crossing Video (created but not published yet)
-* [x] Integration of VUnit and VSG with VSCode
+* [ ] Publish clock crossing video
 * [ ] Environment setup video
 * [ ] CRC function
 * [ ] CRC entity
@@ -28,6 +23,9 @@ Those are features to be targeted in the next release(s).
 * spi-slave to AXIlite-master bridge
 
 ## Tooling/Infrastructure
+* Linting update (upon release > 3.27)
+  * Try making function/procedure arguments indented one level more (requires open-brace for function/procedure indent control)
+  * Enforce snail_case function/procedure arguments (requires funciton 507/508 rules)
 * Add Orbit Package Manager
   * Only once there are signs of a real userbase
 * Optimize linting severity
