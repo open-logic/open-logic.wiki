@@ -25,7 +25,7 @@ Those are features to be targeted in the next release(s).
 ## Tooling/Infrastructure
 * Linting update (upon release > 3.27)
   * Try making function/procedure arguments indented one level more (requires open-brace for function/procedure indent control)
-  * Enforce snail_case function/procedure arguments (requires funciton 507/508 rules)
+  * Enforce snail_case function/procedure arguments (requires function_507/508 resp. procedure_509/509 rules)
 * Add Orbit Package Manager
   * Only once there are signs of a real userbase
 * Optimize linting severity
