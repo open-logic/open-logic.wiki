@@ -4,6 +4,7 @@ Those are features to be targeted in the next release(s).
 
 * [ ] Publish clock crossing video
 * [ ] Environment setup video
+* [ ] Markdown linter for documentation
 * [ ] CRC function
 * [ ] CRC entity
 
