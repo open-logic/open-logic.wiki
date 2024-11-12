@@ -27,11 +27,10 @@ Those are features to be targeted in the next release(s).
 * Linting update (upon release > 3.27)
   * Try making function/procedure arguments indented one level more (requires open-brace for function/procedure indent control)
   * Enforce snail_case function/procedure arguments (requires function_507/508 resp. procedure_509/509 rules)
-* Add Orbit Package Manager
-  * Only once there are signs of a real userbase
-* Optimize linting severity
-  * Warning where applicable 
-  * Treat warnings as errors in CI
+  * Optimize linting severity
+    * Warning where applicable 
+    * Treat warnings as errors in CI
+    * Requires VSG bugfix
 * Dedicated runner PC
   * Allows fixed installation of Vivado/Quartus/Efinity/Modelsim
 * Test synthesis for each entity [bloked: runner PC] 
@@ -41,11 +40,13 @@ Those are features to be targeted in the next release(s).
   - Document VHDL 2008 (tool settings required)
   - Re-add array of unconstrainted std_logic_vectors
   - Change tool integrations to use VHDL 2008
-* Replace to01() from olo_base_pkg_logic by to_01() from ieee.numeric_std
+* Replace to01() from olo_base_pkg_logic by to_01() from ieee.numeric_std (TO_X01 and TO01)
 * Tool update
   * Newest VUnit/GHDL/NVC/...
   * Check if VUnit can now do NVC coverage
   * Check surfer viewer
+* Add formal verification
+* Add test-plan
 
 
 ## Marketing
