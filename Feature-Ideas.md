@@ -3,8 +3,10 @@
 Those are features to be targeted in the next release(s).
 
 * [ ] Environment setup video
-* [ ] CRC function
 * [ ] CRC entity
+* [ ] Hash Table
+* [ ] Hash Map
+* [ ] Video on Associative Entities
 
 # Ideas
 
