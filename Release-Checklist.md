@@ -10,8 +10,8 @@
 * [ ] Push (commit message: DOC: update files for release)
 * [ ] Merge to main (on GitHub through PR), commit message *RELEASE: x.y.z*
 * [ ] Set Tag *x.y.z*
+* [ ] Create release (on github, from tag)
+* [ ] Update badges (includes a coverage simulation) - on the tagged commit
 * [ ] Test fusesoc build 
     * cd and run .github/workflows/test_fusesoc.sh x.y.z
-* [ ] Update badges (includes a coverage simulation) - on the tagged commit
-* [ ] Create release (on github, from tag)
 * [ ] Update fusesoc library (https://github.com/fusesoc/fusesoc-cores)
