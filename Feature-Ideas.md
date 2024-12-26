@@ -4,24 +4,25 @@ Those are features to be targeted in the next release(s).
 
 * [ ] Environment setup video
 * [ ] CRC entity
-* [ ] Hash Table
-* [ ] Hash Map
-* [ ] Video on Associative Entities
+* [ ] Gowin Support (attributes)
+* [ ] Gowin Tutorials
+* [ ] Gearbox (N:M not N:1 or 1:N with changes)
+
 
 # Ideas
 
 ## Entities
 
 * Pulse Shaper (fixed/min duration, hold-off time)
-* Fully AXI slave 
+* Full AXI slave 
   * Shall it be sync (AXI / user clock the same) or async (different clocks)?
 * PWM (symmetric/asymmetric, supporting synchronous current measurement)
 * Stream Merge
 * Stream Split
-* Hash table
-* Gearbox (N:M not N:1 or 1:N with changes)
-* SImplified CAM (allowing to clear an address and read an address)
 * spi-slave to AXIlite-master bridge
+* Hash Table
+* Hash Map
+* Video on Associative Entities
 
 ## Tooling/Infrastructure
 * Linting update (upon release > 3.27)
