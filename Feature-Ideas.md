@@ -3,9 +3,9 @@
 Those are features to be targeted in the next release(s).
 
 * [ ] Environment setup video
-* [ ] CRC entity
+* [x] CRC entity
 * [x] Gowin Support (attributes)
-* [ ] Gowin Tutorials
+* [x] Gowin Tutorials
 * [ ] Gearbox (N:M not N:1 or 1:N with changes)
 
 
