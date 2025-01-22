@@ -23,6 +23,7 @@ Those are features to be targeted in the next release(s).
 * Hash Table
 * Hash Map
 * Video on Associative Entities
+* Stream Compressor (merging "any byte enables" to "block transfers")
 
 ## Tooling/Infrastructure
 * Github action to setup GHDL/VUnit
