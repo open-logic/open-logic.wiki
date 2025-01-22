@@ -25,6 +25,7 @@ Those are features to be targeted in the next release(s).
 * Video on Associative Entities
 
 ## Tooling/Infrastructure
+* Github action to setup GHDL/VUnit
 * Linting update (upon release > 3.27)
   * Try making function/procedure arguments indented one level more (requires open-brace for function/procedure indent control)
   * Enforce snail_case function/procedure arguments (requires function_507/508 resp. procedure_509/509 rules)
