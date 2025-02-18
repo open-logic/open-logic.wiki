@@ -6,6 +6,7 @@ Those are features to be targeted in the next release(s).
 * [ ] Add fixed-point mathematics
 * [ ] Fix questasim tutorial to avoid the "\olo" prefix which is not compatible with some synthesis tools
   * Idea: Create separate "import sv" tutorial that imports all sources to "work"
+* [ ] Add VHDL Rust configuration (see https://github.com/open-logic/open-logic/pull/120)
 
 
 # Ideas
