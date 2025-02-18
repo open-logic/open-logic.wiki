@@ -3,10 +3,9 @@
 Those are features to be targeted in the next release(s).
 
 * [ ] Environment setup video
-* [x] CRC entity
-* [x] Gowin Support (attributes)
-* [x] Gowin Tutorials
-* [ ] Gearbox (N:M not N:1 or 1:N with changes)
+* [ ] Add fixed-point mathematics
+* [ ] Fix questasim tutorial to avoid the "\olo" prefix which is not compatible with some synthesis tools
+  * Idea: Create separate "import sv" tutorial that imports all sources to "work"
 
 
 # Ideas
