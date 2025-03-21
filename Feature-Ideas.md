@@ -24,6 +24,7 @@ Those are features to be targeted in the next release(s).
 * Hash Map
 * Video on Associative Entities
 * Stream Compressor (merging "any byte enables" to "block transfers")
+* PRBS Checker (symmetric to PRBS Generator)
 
 ## Tooling/Infrastructure
 * Github action to setup GHDL/VUnit
