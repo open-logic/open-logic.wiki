@@ -60,3 +60,7 @@ Those are features to be targeted in the next release(s).
 * Educational videos on different topics
 * Blog articles 
 
+## Non backward compatible changes
+
+* olo_base_prbs: Remove PolynomWidth_g (no used anymore, kept for backwards compatibility only)
+
