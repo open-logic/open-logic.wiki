@@ -1,4 +1,7 @@
 * [ ] Prepare release branch
+* [ ] Check en_cl_fix submodule reference
+  * Check if enlcustra/en_cl_fix contains updates and merge
+  * Set tag _open-logic-x.y.z_
 * [ ] Check clean Git History
   * If not, clean-up history by rebasing
 * [ ] Run coverage simulations locally -> Check 100% coverage
