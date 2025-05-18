@@ -52,9 +52,7 @@ Those are features to be targeted in the next release(s).
   * Newest VUnit/GHDL/NVC/...
   * Check if VUnit can now do NVC coverage
   * Check surfer viewer
-* Add formal verification
-* Add test-plan
-
+* Describe what workflows are executed when and why
 
 ## Marketing
 
