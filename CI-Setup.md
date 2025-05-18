@@ -148,13 +148,59 @@ The instance takes as input all information it requires:¨
 
 - instance ID to start
 - AWS region
-- AWS Key
-- AWS secret
-
-The last two bits require you to set-up an IAM user on AWS and 
-
+- AWS Key (see [Authentication](#Authentication))
+- AWS secret (see [Authentication](#Authentication))
 
 GitHub workflows using the AWS instance must at least contain two jobs.
+
+The first job runs on a GitHub cloud runner and simply starts the AWS instance using the action described above.
+
+```
+#Jobs  
+jobs:
+  start-instance:
+    runs-on: ubuntu-latest
+    steps:
+      #General Setup
+      - name: Checkout actions
+        uses: actions/checkout@v4
+      #Start AWS Instance
+      - name: Start Instance
+        uses: ./.github/actions/start-aws-instance
+        with:
+          instance_id: i-08d60c6d6d93c636b
+          region: eu-central-1
+          aws_secret_access_key: ${{ secrets.AWS_SECRET }}
+          aws_access_key_id: ${{ secrets.AWS_KEY }}
+```
+
+The second job is then executed on the AWS instance and actually executes the work. Note the path setup in the second step (described earlier in this document).
+
+```
+#Jobs  
+jobs:
+  start-instance:
+    ...
+
+  do-something:
+    runs-on: [self-hosted, aws]
+    needs: start-instance
+    steps:
+      # Checkout the repository
+      - name: Checkout repo
+        uses: actions/checkout@v4
+        with:
+          submodules: true
+      # Add local tools to path
+      - name: Add local tools
+        run: |
+          echo $LOCAL_TOOLS >> $GITHUB_PATH
+      # Placeholder
+      - name: Do work
+        run: |
+          cd ./doc/tutorials/VivadoTutorial/Files
+          vivado -mode batch -source scripted_build.tcl
+```
 
 
 
