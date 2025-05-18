@@ -1,0 +1,165 @@
+# AWS Runner
+
+## Reasoning
+
+There are a few things that limit the usage of GitHub cloud runners for Open Logic:
+
+- FPGA Tools installation size
+  - GitHub cloud runners only have 30GB/disk, which does not suffice for Vivado alone
+- Setup times
+  - Installing dozens of GB of tools (even if fitting) takes too long
+- Licensing
+  - Some tools require a constant NIC ID for licensing reasons - this is not given with GitHub runners
+
+## Solution Summary
+
+To solve above issues, an AWS instance is set-up as self-hosted GitHub actions runner. On this AWS instance, tools like Vivado, Questa and others are pre-installed. 
+
+For cost reasons, the instance is not running all the time. Workflows needing the instance in a first stage use GitHub cloud runners to start the AWS instance and then execute the main work on the AWS instance. When the AWS instance is unused for 10 minutes, it automatically is stopped.
+
+## AWS Instance Setup
+
+### General
+
+The exact type of EC2 instance is of little importance as long as CPU power and RAM are sufficient. A _t2.xlarge_ instance (4 CPUs, 16 GB RAM) was chosen.
+
+More important is the storage volume. A _gp3_ volume with 200 GB is configured. This is sufficient to hold all tools and costs about $16/month.
+
+### Remote Access
+
+Inbound rules are set-up to allow _ssh_ (remote console access) and _rdp_ (remote desktop) are set up:
+
+![image](https://github.com/user-attachments/assets/da031b22-4df9-4537-9044-59ddfe931cd0)
+
+Install RDP on the instance.
+
+### GitHub Actions Runner
+
+Install GitHub Actions Runner according to [instructions](https://github.com/open-logic/open-logic/settings/actions/runners/new).
+
+Install the systemd service, start and enable it:
+
+```shell
+sudo ./svc.sh install
+sudo ./svc.sh start
+sudo systemctl enable github.runner.<your-org>.<your-runner>.service
+```
+
+To find the exact name of the service, use:
+
+```shell
+systemctl list-units --type=service | grep actions.runner
+```
+
+### Automatic Shutdown
+
+Shutting the AWS instance down from GitHub does not make much sense. There could be multiple jobs queued, if the instance is shut down after the first one completed other jobs may be interrupted in the middle.
+
+Therefore an alarm is set up in AWS to shut down the instance when it is idle for 10 minutes or more. _Idle_ is defined as 4% CPU load or less - this is found to be reliable. If the build runner executes work its CPUs are highly utilized.
+
+![image](https://github.com/user-attachments/assets/fc033d1f-aab3-4d48-87d2-1ffdeefbd380)
+
+The alarm is configured to automatically shut-down the instance:
+
+![image](https://github.com/user-attachments/assets/e4a331ef-bfa9-4cad-b63f-b217f3f6ca2b)
+
+To avoid high billing costs if the CPU utilization does not go down for some reason (e.g. a job in an endless loop), a second alarm is configured to send an e-mail if the instance is running for 3h or more in a row. The e-mail is sent through Amazon SNS to which I registered my e-mail.
+
+![image](https://github.com/user-attachments/assets/e0136cd1-a327-48c6-a9e9-97f37b604a16)
+
+Amazon does not have an _uptime_ metric. Therefore the alarm just fires if _status check_ was OK for 3 hours in a row (which implies the instance is up).
+
+## Authentication
+
+Token based authentication is used because it is simple to use from GitHub runners.
+
+In AWS, a new IAM user must be create for this purposes. This is done under the _Security credential_ entry in the account (top right corner).
+
+![image](https://github.com/user-attachments/assets/e7d438e3-e524-4f09-bddb-dd6e59613024)
+
+The security policy is best added as _inline policy_ to allow to this user only starting and stopping instances:
+
+```
+{
+    "Version": "2012-10-17",
+    "Statement": [
+        {
+            "Effect": "Allow",
+            "Action": [
+                "ec2:StartInstances",
+                "ec2:StopInstances"
+            ],
+            "Resource": "arn:aws:ec2:eu-central-1:612153846898:instance/*"
+        },
+        {
+            "Effect": "Allow",
+            "Action": [
+                "ec2:DescribeInstances"
+            ],
+            "Resource": "*"
+        }
+    ]
+}
+```
+
+Under _Security Credentials_ a new access key can be created:
+
+![image](https://github.com/user-attachments/assets/5cb11763-4c10-4fd3-9544-ecabe6cd0ff9)
+
+Select the option below. Amazon does print a warning because tokens are a legacy authorization - but still they are most usable for CI purposes.
+
+![image](https://github.com/user-attachments/assets/206f4001-0491-45f1-b5b4-9f558b6c3ce5)
+
+
+## Local Tool Installation
+
+Tools are installed on the AWS instance normally. 
+
+The tricky bit is to let GitHub actions use those tools. Normally GitHub runners shall come up _clean_ (with as little dependencies to the host system as possible) and therefore the GitHub runner hides things like the PATH variable from jobs. Even setting it in _etc/environment_ of in the systemd service environment does not work - they are then visible to the actions runner service but not to jobs.
+
+What was found to work is to create an environment variable _LOCAL_TOOLS_ for the runner service and then enable this in the GitHub action YAML.
+
+The variable is edited using:
+
+```shell
+sudo systemctl edit  actions.runner.open-logic-open-logic.AWS-BUILD.service
+```
+
+Then use something like:
+```
+[Service]
+Environment="LOCAL_TOOLS=/home/ubuntu/Programs/Vivado/Vivado/2024.2/bin:/home/ubuntu/some-other-tool"
+```
+
+To make use of the variable, include the following snippet as step in the GitHub job (YAML) before using local tools:
+
+```
+      # Add local tools to path
+      - name: Add local tools
+        run: |
+          echo $LOCAL_TOOLS >> $GITHUB_PATH
+```
+
+### GitHub Workflows
+
+A GitHub action to start an AWS instance is contained in Open Logic _.github/actions/start-aws-instance/action.yml_.
+
+The instance takes as input all information it requires:¨
+
+- instance ID to start
+- AWS region
+- AWS Key
+- AWS secret
+
+The last two bits require you to set-up an IAM user on AWS and 
+
+
+GitHub workflows using the AWS instance must at least contain two jobs.
+
+
+
+
+
+
+
+
