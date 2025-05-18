@@ -113,7 +113,7 @@ Select the option below. Amazon does print a warning because tokens are a legacy
 
 ## Local Tool Installation
 
-Tools are installed on the AWS instance normally. 
+Tools are installed on the AWS instance normally. It is easiest to log-in to the instance through RDP (use a client like _Remmina_) and execute the installers normally.
 
 The tricky bit is to let GitHub actions use those tools. Normally GitHub runners shall come up _clean_ (with as little dependencies to the host system as possible) and therefore the GitHub runner hides things like the PATH variable from jobs. Even setting it in _etc/environment_ of in the systemd service environment does not work - they are then visible to the actions runner service but not to jobs.
 
