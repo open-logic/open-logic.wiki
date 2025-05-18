@@ -1,3 +1,11 @@
+# GitHub Runners
+
+For basic actions not requiring tools with large installation size or node-locked licenses, GitHub cloud runners are used.
+
+This for example is the case for linting and running simulations (except for coverage).
+
+**TODO** Describe setup.
+
 # AWS Runner
 
 ## Reasoning
@@ -117,7 +125,7 @@ Tools are installed on the AWS instance normally. It is easiest to log-in to the
 
 The tricky bit is to let GitHub actions use those tools. Normally GitHub runners shall come up _clean_ (with as little dependencies to the host system as possible) and therefore the GitHub runner hides things like the PATH variable from jobs. Even setting it in _etc/environment_ of in the systemd service environment does not work - they are then visible to the actions runner service but not to jobs.
 
-What was found to work is to create an environment variable _LOCAL_TOOLS_ for the runner service and then enable this in the GitHub action YAML.
+What was found to work is to create as script that exports all environment variables and point to that script by an environment variable _LOCAL_TOOLS_ for the runner service and then execute this script in each step of the job YAML before accessing tools.
 
 The variable is edited using:
 
@@ -128,16 +136,18 @@ sudo systemctl edit  actions.runner.open-logic-open-logic.AWS-BUILD.service
 Then use something like:
 ```
 [Service]
-Environment="LOCAL_TOOLS=/home/ubuntu/Programs/Vivado/Vivado/2024.2/bin:/home/ubuntu/some-other-tool"
+Environment="LOCAL_TOOLS=/home/ubuntu/Programs/setup.sh"
 ```
 
-To make use of the variable, include the following snippet as step in the GitHub job (YAML) before using local tools:
+To make use of the variable, source it **in every step** before using local tools.
 
 ```
-      # Add local tools to path
-      - name: Add local tools
+      # Step
+      - name: Run local Vivado
         run: |
-          echo $LOCAL_TOOLS >> $GITHUB_PATH
+          source $LOCAL_TOOLS
+          vivado --version
+
 ```
 
 ### GitHub Workflows
