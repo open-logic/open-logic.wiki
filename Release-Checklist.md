@@ -4,17 +4,16 @@
   * Set tag _open-logic-x.y.z_
 * [ ] Check clean Git History
   * If not, clean-up history by rebasing
-* [ ] Run coverage simulations locally -> Check 100% coverage
-* [ ] Test tutorial builds: 
-  * Start Microchip deamons
-  * cd and run .github/workflows/rd_builds.sh
 * [ ] Update release notes
 * [ ] Update Fusesoc Corefiles (run tools/fusesoc/UpdateCoreFiles.py --version x.y.z)
 * [ ] Push (commit message: DOC: update files for release)
+* [ ] Create PR
+  * Review coverage report
+  * Review RD builds
 * [ ] Merge to main (on GitHub through PR), commit message *RELEASE: x.y.z*
 * [ ] Set Tag *x.y.z*
 * [ ] Create release (on github, from tag)
-* [ ] Update badges (includes a coverage simulation) - on the tagged commit
 * [ ] Test fusesoc build 
     * cd and run .github/workflows/test_fusesoc.sh x.y.z
 * [ ] Update fusesoc library (https://github.com/fusesoc/fusesoc-cores)
+* [ ] Review results of github actions triggered by the release/merge
