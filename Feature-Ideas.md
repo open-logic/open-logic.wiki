@@ -5,6 +5,7 @@ Those are features to be targeted in the next release(s).
 * [ ] Fixed point math video
 * [ ] Environment setup video
 * [x] Add fixed-point mathematics
+* [x] Add RD build in the cloud
 * [ ] Remove PSI lib porting guide
 * [ ] Fix questasim tutorial to avoid the "\olo" prefix which is not compatible with some synthesis tools
   * Idea: Create separate "import sv" tutorial that imports all sources to "work"
@@ -16,6 +17,8 @@ Those are features to be targeted in the next release(s).
 
 ## Entities
 
+* Fixed Value(s) VC 
+  * multiple constant olo_fix values from python to HDL through one file
 * Pulse Shaper (fixed/min duration, hold-off time)
 * Full AXI slave 
   * Shall it be sync (AXI / user clock the same) or async (different clocks)?
@@ -53,6 +56,15 @@ Those are features to be targeted in the next release(s).
   * Check if VUnit can now do NVC coverage
   * Check surfer viewer
 * Describe what workflows are executed when and why
+* Followup VSG items
+* Add synthesis for all entities as workflow
+  * YML based configurations
+  * automatic wrapper creation
+* Add fusesoc test as workflow
+  * Local version to RD build (on PR to main)
+  * Remote version upon request
+  * Shall use "newest version available"
+* Create "Compile oder list"
 
 ## Marketing
 
