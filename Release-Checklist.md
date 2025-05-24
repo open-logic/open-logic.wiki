@@ -6,7 +6,7 @@
 * [ ] Check clean Git History
   * If not, clean-up history by rebasing
 * [ ] Update release notes
-* [ ] Update Fusesoc Corefiles (run tools/fusesoc/UpdateCoreFiles.py --version x.y.z)
+* [ ] Update Fusesoc Corefiles (run tools/fusesoc/UpdateCoreFiles.py --version=x.y.z --cl-fix-version=x.y.z
 * [ ] Push (commit message: DOC: update files for release)
 * [ ] Create PR
   * Review coverage report
