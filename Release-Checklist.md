@@ -1,12 +1,12 @@
 * [ ] Prepare release branch
 * [ ] Check en_cl_fix submodule reference
   * Check if enlcustra/en_cl_fix contains updates and merge
-  * Set tag _open-logic-x.y.z_ (if changed)
-  * Create release (if changed)
 * [ ] Check clean Git History
   * If not, clean-up history by rebasing
 * [ ] Update release notes
 * [ ] Update Fusesoc Corefiles (run tools/fusesoc/UpdateCoreFiles.py --version=x.y.z --cl-fix-version=x.y.z
+* [ ] Release en_cl_fix (if changed)
+  * Set tag open-logic-x.y.z 
 * [ ] Push (commit message: DOC: update files for release)
 * [ ] Create PR
   * Review coverage report
