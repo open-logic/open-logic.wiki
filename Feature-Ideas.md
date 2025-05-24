@@ -74,4 +74,5 @@ Those are features to be targeted in the next release(s).
 ## Non backward compatible changes
 
 * olo_base_prbs: Remove PolynomWidth_g (no used anymore, kept for backwards compatibility only)
+* remove all unused ports according to VHDL_LS
 
