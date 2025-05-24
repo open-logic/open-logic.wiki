@@ -15,6 +15,7 @@
 * [ ] Set Tag *x.y.z*
 * [ ] Create release (on github, from tag)
 * [ ] Test fusesoc build 
-    * cd and run .github/workflows/test_fusesoc.sh x.y.z
-* [ ] Update fusesoc library (https://github.com/fusesoc/fusesoc-cores)
+    * local: cd and run .github/workflows/scripts/test_fusesoc.sh x.y.z
+    * aws: trigger FuseSoC Tests workflow manually (after all releases are created)
 * [ ] Review results of github actions triggered by the release/merge
+* [ ] Update fusesoc library (https://github.com/fusesoc/fusesoc-cores)
