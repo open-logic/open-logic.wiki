@@ -29,7 +29,6 @@ Those are features to be targeted in the next release(s).
 * PRBS Checker (symmetric to PRBS Generator)
 
 ## Tooling/Infrastructure
-* Github action to setup GHDL/VUnit
 * Linting update (upon release > 3.27)
   * Try making function/procedure arguments indented one level more (requires open-brace for function/procedure indent control)
   * Enforce snail_case function/procedure arguments (requires function_507/508 resp. procedure_509/509 rules)
@@ -37,8 +36,6 @@ Those are features to be targeted in the next release(s).
     * Warning where applicable 
     * Treat warnings as errors in CI
     * Requires VSG bugfix
-* Dedicated runner PC
-  * Allows fixed installation of Vivado/Quartus/Efinity/Modelsim
 * Test synthesis for each entity [bloked: runner PC] 
 * Move VCs/TBs to olo library (allows using VCs in other projets)
 * Make all code VHDL 2008 
@@ -56,10 +53,6 @@ Those are features to be targeted in the next release(s).
 * Add synthesis for all entities as workflow
   * YML based configurations
   * automatic wrapper creation
-* Add fusesoc test as workflow
-  * Local version to RD build (on PR to main)
-  * Remote version upon request
-  * Shall use "newest version available"
 * Create "Compile oder list"
 
 ## Marketing
