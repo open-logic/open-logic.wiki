@@ -2,14 +2,9 @@
 
 Those are features to be targeted in the next release(s).
 
-* [ ] Fixed point math video
-* [ ] Environment setup video
-* [x] Add fixed-point mathematics
-* [x] Add RD build in the cloud
 * [ ] Remove PSI lib porting guide
 * [ ] Fix questasim tutorial to avoid the "\olo" prefix which is not compatible with some synthesis tools
   * Idea: Create separate "import sv" tutorial that imports all sources to "work"
-* [ ] Add VHDL Rust configuration (see https://github.com/open-logic/open-logic/pull/120)
 * [ ] Split figures (PNG per figure with embedded drawio)
 
 
@@ -25,7 +20,8 @@ Those are features to be targeted in the next release(s).
 * PWM (symmetric/asymmetric, supporting synchronous current measurement)
 * Stream Merge
 * Stream Split
-* spi-slave to AXIlite-master bridge
+* spi-slave to AXIlite-master bridge (also UART?)
+  * Compmae to https://github.com/airhdl/spi-to-axi-bridge
 * Hash Table
 * Hash Map
 * Video on Associative Entities
@@ -68,8 +64,9 @@ Those are features to be targeted in the next release(s).
 
 ## Marketing
 
-* Educational videos on different topics
-* Blog articles 
+* LinkedIn article to fixed point design
+* Fixed point math video
+* Environment setup video
 
 ## Non backward compatible changes
 
