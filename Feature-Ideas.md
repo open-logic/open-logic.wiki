@@ -2,11 +2,33 @@
 
 Those are features to be targeted in the next release(s).
 
-* [ ] Remove PSI lib porting guide
-* [ ] Fix questasim tutorial to avoid the "\olo" prefix which is not compatible with some synthesis tools
-  * Idea: Create separate "import sv" tutorial that imports all sources to "work"
-* [ ] Split figures (PNG per figure with embedded drawio)
+* [ ] CI Synthesis
+  * [x] Write YAML based synthesis
+  * [x] Create YAML for all areas
+  * [x] Fix all tool issues found
+  * [ ] Setup CI Job
+  * [ ] Cleanup Python
+  * [ ] Test runtime on different instance types
+* [ ] Various doc things
+  * [ ] Document the tool versions used for test synthesis
+  * [ ] Describe what workflows are executed when and why
+* [ ] Breaking changes 
+  - some synth related changes are slightly breaking, hence the next release will be 4.0.0 and we can add the other breaking changes along
+  - [ ] Unify polynomials between PRBS and CRC (shall be > 32 bit capable)
+  - [ ] Unify the name of ClkFrequency, FreqClk etc.
+  - [ ] Change olo_fix_rund and olo_fix_saturate to round/sat by default
+  - [ ] remove all unused ports according to VHDL_LS
+  - [ ] Make all code VHDL 2008 
+    - [ ] use "all" keyword for sensitivity lists
+    - [ ] Document VHDL 2008 (tool settings required)
+    - [ ] Re-add array of unconstrainted std_logic_vectors (accepted by quartus?)
+    - [ ] Change tool integrations to use VHDL 2008
 
+# Ongoing by Contributors
+* Pulse Shaper (fixed/min duration, hold-off time)
+* PWM 
+* Stream Merge
+* Stream Split
 
 # Ideas
 
@@ -14,17 +36,12 @@ Those are features to be targeted in the next release(s).
 
 * Fixed Value(s) VC 
   * multiple constant olo_fix values from python to HDL through one file
-* Pulse Shaper (fixed/min duration, hold-off time)
 * Full AXI slave 
   * Shall it be sync (AXI / user clock the same) or async (different clocks)?
-* PWM (symmetric/asymmetric, supporting synchronous current measurement)
-* Stream Merge
-* Stream Split
 * spi-slave to AXIlite-master bridge (also UART?)
   * Compmae to https://github.com/airhdl/spi-to-axi-bridge
 * Hash Table
 * Hash Map
-* Video on Associative Entities
 * Stream Compressor (merging "any byte enables" to "block transfers")
 * PRBS Checker (symmetric to PRBS Generator)
 
@@ -32,31 +49,21 @@ Those are features to be targeted in the next release(s).
 * Linting update (upon release > 3.27)
   * Try making function/procedure arguments indented one level more (requires open-brace for function/procedure indent control)
   * Enforce snail_case function/procedure arguments (requires function_507/508 resp. procedure_509/509 rules)
-  * Optimize linting severity
-    * Warning where applicable 
-    * Treat warnings as errors in CI
-    * Requires VSG bugfix
-* Test synthesis for each entity [bloked: runner PC] 
 * Move VCs/TBs to olo library (allows using VCs in other projets)
-* Make all code VHDL 2008 
-  - use "all" keyword for sensitivity lists
-  - Document VHDL 2008 (tool settings required)
-  - Re-add array of unconstrainted std_logic_vectors
-  - Change tool integrations to use VHDL 2008
-* Replace to01() from olo_base_pkg_logic by to_01() from ieee.numeric_std (TO_X01 and TO01)
 * Tool update
   * Newest VUnit/GHDL/NVC/...
   * Check if VUnit can now do NVC coverage
-  * Check surfer viewer
-* Describe what workflows are executed when and why
-* Followup VSG items
-* Add synthesis for all entities as workflow
-  * YML based configurations
-  * automatic wrapper creation
+  * Switch to surfer viewer
 * Create "Compile oder list"
+* Check for latches in CI Synthesis
+* [ ] Remove PSI lib porting guide
+* [ ] Fix questasim tutorial to avoid the "\olo" prefix which is not compatible with some synthesis tools
+  * Idea: Create separate "import sv" tutorial that imports all sources to "work"
+* [ ] Split figures (PNG per figure with embedded drawio)
 
 ## Marketing
 
+* Video on Associative Entities
 * LinkedIn article to fixed point design
 * Fixed point math video
 * Environment setup video
