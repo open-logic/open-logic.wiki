@@ -23,6 +23,7 @@ Those are features to be targeted in the next release(s).
     - [ ] Document VHDL 2008 (tool settings required)
     - [ ] Re-add array of unconstrainted std_logic_vectors (accepted by quartus?)
     - [ ] Change tool integrations to use VHDL 2008
+* [ ] Add IgnoreArbitration_g to I2c Master, see [issue](https://github.com/open-logic/open-logic/issues/151)
 
 # Ongoing by Contributors
 * Pulse Shaper (fixed/min duration, hold-off time)
