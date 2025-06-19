@@ -7,7 +7,7 @@ Those are features to be targeted in the next release(s).
   * [x] Create YAML for all areas
   * [x] Fix all tool issues found
   * [ ] Setup CI Job
-  * [ ] Cleanup Python
+  * [x] Cleanup Python
   * [ ] Test runtime on different instance types
 * [ ] Various doc things
   * [ ] Document the tool versions used for test synthesis
