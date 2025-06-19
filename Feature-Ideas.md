@@ -61,6 +61,7 @@ Those are features to be targeted in the next release(s).
 * [ ] Fix questasim tutorial to avoid the "\olo" prefix which is not compatible with some synthesis tools
   * Idea: Create separate "import sv" tutorial that imports all sources to "work"
 * [ ] Split figures (PNG per figure with embedded drawio)
+* [ ] Simplify RAM initialization (VHDL-2008 related)
 
 ## Marketing
 
