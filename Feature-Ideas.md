@@ -9,6 +9,7 @@ Those are features to be targeted in the next release(s).
   * [ ] Setup CI Job
   * [x] Cleanup Python
   * [ ] Test runtime on different instance types
+  * [ ] Add coverage check (--dry-run) to HDL Check
 * [ ] Various doc things
   * [ ] Document the tool versions used for test synthesis
   * [ ] Describe what workflows are executed when and why
