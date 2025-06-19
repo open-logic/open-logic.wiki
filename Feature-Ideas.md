@@ -2,15 +2,15 @@
 
 Those are features to be targeted in the next release(s).
 
-* [ ] CI Synthesis
+* [x] CI Synthesis
   * [x] Write YAML based synthesis
   * [x] Create YAML for all areas
   * [x] Fix all tool issues found
   * [x] Setup CI Job
   * [x] Cleanup Python
-  * [ ] Test runtime on different instance types
-  * [ ] Add coverage check (--dry-run) to HDL Check
-  * [ ] Add results.txt to artifacts
+  * [x] Test runtime on different instance types
+  * [x] Add coverage check (--dry-run) to HDL Check
+  * [x] Add results.txt to artifacts
 * [ ] Various doc things
   * [ ] Document the tool versions used for test synthesis
   * [ ] Describe what workflows are executed when and why
