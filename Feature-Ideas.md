@@ -19,7 +19,7 @@ Those are features to be targeted in the next release(s).
   - [ ] Change olo_fix_rund and olo_fix_saturate to round/sat by default
   - [ ] remove all unused ports according to VHDL_LS
   - [ ] Make all code VHDL 2008 
-    - [ ] use "all" keyword for sensitivity lists
+    - [x] use "all" keyword for sensitivity lists
     - [x] Document VHDL 2008 (tool settings required)
     - [x] Re-add array of unconstrainted std_logic_vectors (accepted by quartus?)
     - [x] Change tool integrations to use VHDL 2008
