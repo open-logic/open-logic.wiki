@@ -10,6 +10,7 @@ Those are features to be targeted in the next release(s).
   * [x] Cleanup Python
   * [ ] Test runtime on different instance types
   * [ ] Add coverage check (--dry-run) to HDL Check
+  * [ ] Add results.txt to artifacts
 * [ ] Various doc things
   * [ ] Document the tool versions used for test synthesis
   * [ ] Describe what workflows are executed when and why
