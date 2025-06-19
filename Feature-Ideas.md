@@ -20,9 +20,9 @@ Those are features to be targeted in the next release(s).
   - [ ] remove all unused ports according to VHDL_LS
   - [ ] Make all code VHDL 2008 
     - [ ] use "all" keyword for sensitivity lists
-    - [ ] Document VHDL 2008 (tool settings required)
-    - [ ] Re-add array of unconstrainted std_logic_vectors (accepted by quartus?)
-    - [ ] Change tool integrations to use VHDL 2008
+    - [x] Document VHDL 2008 (tool settings required)
+    - [x] Re-add array of unconstrainted std_logic_vectors (accepted by quartus?)
+    - [x] Change tool integrations to use VHDL 2008
 * [ ] Add IgnoreArbitration_g to I2c Master, see [issue](https://github.com/open-logic/open-logic/issues/151)
 
 # Ongoing by Contributors
