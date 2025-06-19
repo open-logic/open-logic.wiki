@@ -6,7 +6,7 @@ Those are features to be targeted in the next release(s).
   * [x] Write YAML based synthesis
   * [x] Create YAML for all areas
   * [x] Fix all tool issues found
-  * [ ] Setup CI Job
+  * [x] Setup CI Job
   * [x] Cleanup Python
   * [ ] Test runtime on different instance types
   * [ ] Add coverage check (--dry-run) to HDL Check
