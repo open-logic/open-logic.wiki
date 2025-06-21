@@ -19,7 +19,7 @@ Those are features to be targeted in the next release(s).
   - [ ] Unify polynomials between PRBS and CRC (shall be > 32 bit capable)
   - [ ] Unify the name of ClkFrequency, FreqClk etc.
   - [x] Change olo_fix_rund and olo_fix_saturate to round/sat by default
-  - [ ] remove all unused ports according to VHDL_LS
+  - [x] remove all unused ports according to VHDL_LS
   - [x] Make all code VHDL 2008 
     - [x] use "all" keyword for sensitivity lists
     - [x] Document VHDL 2008 (tool settings required)
