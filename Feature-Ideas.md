@@ -14,9 +14,9 @@ Those are features to be targeted in the next release(s).
 * [ ] Various doc things
   * [ ] Document the tool versions used for test synthesis
   * [ ] Describe what workflows are executed when and why
-* [ ] Breaking changes 
+* [x] Breaking changes 
   - some synth related changes are slightly breaking, hence the next release will be 4.0.0 and we can add the other breaking changes along
-  - [ ] Unify polynomials between PRBS and CRC (shall be > 32 bit capable)
+  - [x] Unify polynomials between PRBS and CRC (shall be > 32 bit capable)
   - [x] Change olo_fix_rund and olo_fix_saturate to round/sat by default
   - [x] remove all unused ports according to VHDL_LS
   - [x] Make all code VHDL 2008 
