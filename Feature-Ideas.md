@@ -17,7 +17,6 @@ Those are features to be targeted in the next release(s).
 * [ ] Breaking changes 
   - some synth related changes are slightly breaking, hence the next release will be 4.0.0 and we can add the other breaking changes along
   - [ ] Unify polynomials between PRBS and CRC (shall be > 32 bit capable)
-  - [ ] Unify the name of ClkFrequency, FreqClk etc.
   - [x] Change olo_fix_rund and olo_fix_saturate to round/sat by default
   - [x] remove all unused ports according to VHDL_LS
   - [x] Make all code VHDL 2008 
