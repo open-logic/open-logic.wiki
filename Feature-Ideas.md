@@ -11,9 +11,9 @@ Those are features to be targeted in the next release(s).
   * [x] Test runtime on different instance types
   * [x] Add coverage check (--dry-run) to HDL Check
   * [x] Add results.txt to artifacts
-* [ ] Various doc things
-  * [ ] Document the tool versions used for test synthesis
-  * [ ] Describe what workflows are executed when and why
+* [x] Various doc things
+  * [x] Document the tool versions used for test synthesis
+  * [x] Describe what workflows are executed when and why
 * [x] Breaking changes 
   - some synth related changes are slightly breaking, hence the next release will be 4.0.0 and we can add the other breaking changes along
   - [x] Unify polynomials between PRBS and CRC (shall be > 32 bit capable)
