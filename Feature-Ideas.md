@@ -24,6 +24,7 @@ Those are features to be targeted in the next release(s).
     - [x] Document VHDL 2008 (tool settings required)
     - [x] Re-add array of unconstrainted std_logic_vectors (accepted by quartus?)
     - [x] Change tool integrations to use VHDL 2008
+* [x] Create "Compile oder list"
 * [ ] Add IgnoreArbitration_g to I2c Master, see [issue](https://github.com/open-logic/open-logic/issues/151)
   - Only if still open (feedback pending)
 
@@ -52,12 +53,10 @@ Those are features to be targeted in the next release(s).
 * Linting update (upon release > 3.27)
   * Try making function/procedure arguments indented one level more (requires open-brace for function/procedure indent control)
   * Enforce snail_case function/procedure arguments (requires function_507/508 resp. procedure_509/509 rules)
-* Move VCs/TBs to olo library (allows using VCs in other projets)
 * Tool update
   * Newest VUnit/GHDL/NVC/...
   * Check if VUnit can now do NVC coverage
   * Switch to surfer viewer
-* Create "Compile oder list"
 * Check for latches in CI Synthesis
 * [ ] Remove PSI lib porting guide
 * [ ] Fix questasim tutorial to avoid the "\olo" prefix which is not compatible with some synthesis tools
@@ -76,6 +75,5 @@ Those are features to be targeted in the next release(s).
 
 ## Non backward compatible changes
 
-* olo_base_prbs: Remove PolynomWidth_g (no used anymore, kept for backwards compatibility only)
-* remove all unused ports according to VHDL_LS
+* none pending
 
