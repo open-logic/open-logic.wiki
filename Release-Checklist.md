@@ -5,6 +5,7 @@
   * If not, clean-up history by rebasing
 * [ ] Update release notes
 * [ ] Update Fusesoc Corefiles (run tools/fusesoc/UpdateCoreFiles.py --version=x.y.z --cl-fix-version=x.y.z
+* [ ] Update Compile Order (run python3 sim/run.py --compile_list)
 * [ ] Release en_cl_fix (if changed)
   * Set tag open-logic-x.y.z 
 * [ ] Push (commit message: DOC: update files for release)
