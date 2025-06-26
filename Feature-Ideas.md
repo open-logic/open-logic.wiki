@@ -25,8 +25,7 @@ Those are features to be targeted in the next release(s).
     - [x] Re-add array of unconstrainted std_logic_vectors (accepted by quartus?)
     - [x] Change tool integrations to use VHDL 2008
 * [x] Create "Compile oder list"
-* [ ] Add IgnoreArbitration_g to I2c Master, see [issue](https://github.com/open-logic/open-logic/issues/151)
-  - Only if still open (feedback pending)
+* [ ] Fix Libero Build on AWS (Until then, check Libero build locally)
 
 # Ongoing by Contributors
 * Pulse Shaper (fixed/min duration, hold-off time)
