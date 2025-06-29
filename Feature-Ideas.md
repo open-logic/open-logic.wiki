@@ -2,29 +2,6 @@
 
 Those are features to be targeted in the next release(s).
 
-* [x] CI Synthesis
-  * [x] Write YAML based synthesis
-  * [x] Create YAML for all areas
-  * [x] Fix all tool issues found
-  * [x] Setup CI Job
-  * [x] Cleanup Python
-  * [x] Test runtime on different instance types
-  * [x] Add coverage check (--dry-run) to HDL Check
-  * [x] Add results.txt to artifacts
-* [x] Various doc things
-  * [x] Document the tool versions used for test synthesis
-  * [x] Describe what workflows are executed when and why
-* [x] Breaking changes 
-  - some synth related changes are slightly breaking, hence the next release will be 4.0.0 and we can add the other breaking changes along
-  - [x] Unify polynomials between PRBS and CRC (shall be > 32 bit capable)
-  - [x] Change olo_fix_rund and olo_fix_saturate to round/sat by default
-  - [x] remove all unused ports according to VHDL_LS
-  - [x] Make all code VHDL 2008 
-    - [x] use "all" keyword for sensitivity lists
-    - [x] Document VHDL 2008 (tool settings required)
-    - [x] Re-add array of unconstrainted std_logic_vectors (accepted by quartus?)
-    - [x] Change tool integrations to use VHDL 2008
-* [x] Create "Compile oder list"
 * [ ] Fix Libero Build on AWS (Until then, check Libero build locally)
 
 # Ongoing by Contributors
@@ -74,5 +51,5 @@ Those are features to be targeted in the next release(s).
 
 ## Non backward compatible changes
 
-* none pending
+* Remove to01() and to01x() - replaced by VHDL-2008 ieee functions
 
