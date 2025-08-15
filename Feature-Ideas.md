@@ -2,7 +2,11 @@
 
 Those are features to be targeted in the next release(s).
 
-* [ ] Fix Libero Build on AWS (Until then, check Libero build locally)
+* [x] Fix Libero Build on AWS (Until then, check Libero build locally)
+* [x] Weighted RR arbiter (contribution rene)
+* [ ] Deficit RR arbiter (contribution rene)
+* [ ] I2C prescaler (contribution alex)
+* [ ] en_cl_fix update
 
 # Ongoing by Contributors
 * Pulse Shaper (fixed/min duration, hold-off time)
@@ -52,4 +56,31 @@ Those are features to be targeted in the next release(s).
 ## Non backward compatible changes
 
 * Remove to01() and to01x() - replaced by VHDL-2008 ieee functions
+
+## OKRs - H2/2025
+
+* Become a multi member project
+  * Have at least 3 regular contributors (with issues, fixes, code, reviews...)
+    * rene, tiago, ...
+  * Have at least 3 contributed entities
+    * arb_wrr, ...
+  * Answer PRs/Issues within 1 week
+    * ongoing
+* Enter DSP domain
+  * Have ported at least 10 PSI Fix entities
+    * not started
+  * Have a fixed point RD 
+    * not started
+  * Find at least 2 channels (e.g. linked-in groups) to communicated
+    * not started
+* Growth
+  * Support cologne chip
+    * kit doone - rd todo
+  * Have at least 1k GitHub stars
+    * onging
+  * At least 5 Reddit posts
+    * introduction post
+  * Found at least one financing source for 1k
+    * paused
+
 
