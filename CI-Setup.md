@@ -29,9 +29,9 @@ For cost reasons, the instance is not running all the time. Workflows needing th
 
 ### General
 
-The exact type of EC2 instance is of little importance as long as CPU power and RAM are sufficient. A _t2.xlarge_ instance (4 CPUs, 16 GB RAM) was chosen.
+The exact type of EC2 instance is of little importance as long as CPU power and RAM are sufficient. A _t3.xlarge_ instance (4 CPUs, 16 GB RAM) is used at the moment but the exact instance type can be configured through a GitHub variable.
 
-More important is the storage volume. A _gp3_ volume with 200 GB is configured. This is sufficient to hold all tools and costs about $16/month.
+More important is the storage volume. A _gp3_ volume with 200 GB is configured. This is sufficient to hold all tools. The _gp3_ volume is created from an AMI image only when needed (the AMI image is configurable through a GitHub variable).
 
 ### Remote Access
 
