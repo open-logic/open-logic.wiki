@@ -150,6 +150,12 @@ To make use of the variable, source it **in every step** before using local tool
 
 ```
 
+### Tool Licenses
+
+Tool licenses are running on fixed NIC addresses. For every NIC address an ENI was created on AWS - those ENIs are then attached to the instance when it is created, so the licenses work. The licenses themselves are on the AMI image used for initializing the instance.
+
+<img width="1676" height="353" alt="image" src="https://github.com/user-attachments/assets/0792935e-2744-4106-9301-f2da6b17467c" />
+
 ### GitHub Workflows
 
 A GitHub action to start an AWS instance is contained in Open Logic _.github/actions/start-aws-instance/action.yml_.
