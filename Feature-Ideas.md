@@ -7,6 +7,7 @@ Those are features to be targeted in the next release(s).
 * [ ] Deficit RR arbiter (contribution rene)
 * [ ] I2C prescaler (contribution alex)
 * [ ] en_cl_fix update
+* [ ] Create AWS Alarms once and reuse them
 
 # Ongoing by Contributors
 * Pulse Shaper (fixed/min duration, hold-off time)
