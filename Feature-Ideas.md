@@ -7,6 +7,7 @@ Those are features to be targeted in the next release(s).
 * [ ] Deficit RR arbiter (contribution rene)
 * [ ] I2C prescaler (contribution alex)
 * [ ] en_cl_fix update
+* [ ] Add Dan Boschens design pattern to olo_fix (yeld in + out)
 * [ ] Create AWS Alarms once and reuse them
 
 # Ongoing by Contributors
