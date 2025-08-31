@@ -6,8 +6,7 @@ Those are features to be targeted in the next release(s).
 * [x] Weighted RR arbiter (contribution rene)
 * [ ] Deficit RR arbiter (contribution rene)
 * [ ] I2C prescaler (contribution alex)
-* [ ] en_cl_fix update
-* [ ] Check if VHDL-2008 to_01() must be reverted (quartus doees not know it)
+* [x] en_cl_fix update
 * [ ] Create AWS Alarms once and reuse them
 
 # Ongoing by Contributors
