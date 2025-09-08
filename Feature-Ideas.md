@@ -4,10 +4,10 @@ Those are features to be targeted in the next release(s).
 
 * [x] Fix Libero Build on AWS (Until then, check Libero build locally)
 * [x] Weighted RR arbiter (contribution rene)
-* [ ] Deficit RR arbiter (contribution rene)
-* [ ] I2C prescaler (contribution alex)
+* [x] I2C prescaler (contribution alex)
 * [x] en_cl_fix update
 * [ ] Create AWS Alarms once and reuse them
+* [ ] CRC append / CRC check
 
 # Ongoing by Contributors
 * Pulse Shaper (fixed/min duration, hold-off time)
@@ -19,6 +19,7 @@ Those are features to be targeted in the next release(s).
 
 ## Entities
 
+* [ ] Deficit RR arbiter (contribution rene)
 * Fixed Value(s) VC 
   * multiple constant olo_fix values from python to HDL through one file
 * Full AXI slave 
