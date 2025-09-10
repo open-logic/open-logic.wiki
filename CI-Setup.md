@@ -130,7 +130,7 @@ What was found to work is to create as script that exports all environment varia
 The variable is edited using:
 
 ```shell
-sudo systemctl edit  actions.runner.open-logic-open-logic.AWS-BUILD.service
+sudo systemctl edit actions.runner.open-logic-open-logic.AWS-BUILD.service
 ```
 
 Then use something like:
