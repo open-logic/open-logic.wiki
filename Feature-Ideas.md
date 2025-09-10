@@ -6,7 +6,7 @@ Those are features to be targeted in the next release(s).
 * [x] Weighted RR arbiter (contribution rene)
 * [x] I2C prescaler (contribution alex)
 * [x] en_cl_fix update
-* [ ] Create AWS Alarms once and reuse them
+* [x] Create AWS Alarms once and reuse them
 * [ ] CRC append / CRC check
 
 # Ongoing by Contributors
