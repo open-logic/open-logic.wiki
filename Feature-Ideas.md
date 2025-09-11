@@ -8,6 +8,7 @@ Those are features to be targeted in the next release(s).
 * [x] en_cl_fix update
 * [x] Create AWS Alarms once and reuse them
 * [ ] CRC append / CRC check
+* [ ] Check for latches in CI Synthesis
 
 # Ongoing by Contributors
 * Pulse Shaper (fixed/min duration, hold-off time)
@@ -39,7 +40,6 @@ Those are features to be targeted in the next release(s).
   * Newest VUnit/GHDL/NVC/...
   * Check if VUnit can now do NVC coverage
   * Switch to surfer viewer
-* Check for latches in CI Synthesis
 * [ ] Remove PSI lib porting guide
 * [ ] Fix questasim tutorial to avoid the "\olo" prefix which is not compatible with some synthesis tools
   * Idea: Create separate "import sv" tutorial that imports all sources to "work"
