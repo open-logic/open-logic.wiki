@@ -7,7 +7,7 @@ Those are features to be targeted in the next release(s).
 * [x] I2C prescaler (contribution alex)
 * [x] en_cl_fix update
 * [x] Create AWS Alarms once and reuse them
-* [ ] CRC append / CRC check
+* [x] CRC append / CRC check
 * [x] Check for latches in CI Synthesis
 
 # Ongoing by Contributors
