@@ -38,7 +38,7 @@ Those are features to be targeted in the next release(s).
   * Try making function/procedure arguments indented one level more (requires open-brace for function/procedure indent control)
   * Enforce snail_case function/procedure arguments (requires function_507/508 resp. procedure_509/509 rules)
 * Tool update
-  * Newest VUnit/GHDL/NVC/...
+  * Newest VUnit/GHDL/NVC/... (faster CI performance?)
   * Check if VUnit can now do NVC coverage
   * Switch to surfer viewer
 * [ ] Remove PSI lib porting guide
