@@ -8,7 +8,7 @@ Those are features to be targeted in the next release(s).
 * [x] en_cl_fix update
 * [x] Create AWS Alarms once and reuse them
 * [ ] CRC append / CRC check
-* [ ] Check for latches in CI Synthesis
+* [x] Check for latches in CI Synthesis
 
 # Ongoing by Contributors
 * Pulse Shaper (fixed/min duration, hold-off time)
@@ -33,6 +33,7 @@ Those are features to be targeted in the next release(s).
 * PRBS Checker (symmetric to PRBS Generator)
 
 ## Tooling/Infrastructure
+* Check for combinatorial loopy in CI synthesis
 * Linting update (upon release > 3.27)
   * Try making function/procedure arguments indented one level more (requires open-brace for function/procedure indent control)
   * Enforce snail_case function/procedure arguments (requires function_507/508 resp. procedure_509/509 rules)
