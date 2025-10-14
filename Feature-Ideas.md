@@ -2,19 +2,10 @@
 
 Those are features to be targeted in the next release(s).
 
-* [x] Fix Libero Build on AWS (Until then, check Libero build locally)
-* [x] Weighted RR arbiter (contribution rene)
-* [x] I2C prescaler (contribution alex)
-* [x] en_cl_fix update
-* [x] Create AWS Alarms once and reuse them
-* [x] CRC append / CRC check
-* [x] Check for latches in CI Synthesis
+* [ ] Cologne Chip Support
 
 # Ongoing by Contributors
-* Pulse Shaper (fixed/min duration, hold-off time)
-* PWM 
-* Stream Merge
-* Stream Split
+* Hash Table
 
 # Ideas
 
@@ -27,10 +18,10 @@ Those are features to be targeted in the next release(s).
   * Shall it be sync (AXI / user clock the same) or async (different clocks)?
 * spi-slave to AXIlite-master bridge (also UART?)
   * Compmae to https://github.com/airhdl/spi-to-axi-bridge
-* Hash Table
-* Hash Map
 * Stream Compressor (merging "any byte enables" to "block transfers")
 * PRBS Checker (symmetric to PRBS Generator)
+* Sample and Hold (simplifies fix-tutorial)
+* AXI-S rate limiter
 
 ## Tooling/Infrastructure
 * Check for combinatorial loopy in CI synthesis
