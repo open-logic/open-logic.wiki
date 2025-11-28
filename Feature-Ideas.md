@@ -2,7 +2,9 @@
 
 Those are features to be targeted in the next release(s).
 
-* [ ] Cologne Chip Support
+* [x] Cologne Chip Support
+* [x] AXI-S rate limiter
+* [ ] Yosys support + synthesis test
 
 # Ongoing by Contributors
 * Hash Table
@@ -21,7 +23,6 @@ Those are features to be targeted in the next release(s).
 * Stream Compressor (merging "any byte enables" to "block transfers")
 * PRBS Checker (symmetric to PRBS Generator)
 * Sample and Hold (simplifies fix-tutorial)
-* AXI-S rate limiter
 
 ## Tooling/Infrastructure
 * Check for combinatorial loopy in CI synthesis
