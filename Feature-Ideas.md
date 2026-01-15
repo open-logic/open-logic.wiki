@@ -2,9 +2,10 @@
 
 Those are features to be targeted in the next release(s).
 
-* [x] Cologne Chip Support
-* [x] AXI-S rate limiter
-* [ ] Yosys support + synthesis test
+* [x] CORDIC vect
+* [x] CORDIC rot
+* [x] Binary Divider
+* [ ] Latency Compensator
 
 # Ongoing by Contributors
 * Hash Table
@@ -23,6 +24,9 @@ Those are features to be targeted in the next release(s).
 * Stream Compressor (merging "any byte enables" to "block transfers")
 * PRBS Checker (symmetric to PRBS Generator)
 * Sample and Hold (simplifies fix-tutorial)
+* Extend *olo_base_rate_limit* with packet modes
+  * *PACKETS* - number of packets per period (last based)
+  * *PACKET_BEATS* - same as *BLOCK* but completing the last packet (and carry over the additional beats to the counter for the next period?)
 
 ## Tooling/Infrastructure
 * Check for combinatorial loopy in CI synthesis
