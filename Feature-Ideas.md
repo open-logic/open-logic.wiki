@@ -5,7 +5,7 @@ Those are features to be targeted in the next release(s).
 * [x] CORDIC vect
 * [x] CORDIC rot
 * [x] Binary Divider
-* [ ] Latency Compensator
+* [x] Latency Compensator
 
 # Ongoing by Contributors
 * Hash Table
