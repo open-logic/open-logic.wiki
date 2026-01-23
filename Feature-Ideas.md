@@ -2,10 +2,9 @@
 
 Those are features to be targeted in the next release(s).
 
-* [x] CORDIC vect
-* [x] CORDIC rot
-* [x] Binary Divider
-* [x] Latency Compensator
+* [ ] CIC downsampling filters
+* [ ] Sample and Hold
+* [ ] Add section "timing" to entity list
 
 # Ongoing by Contributors
 * Hash Table
