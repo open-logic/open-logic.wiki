@@ -2,7 +2,7 @@
 
 Those are features to be targeted in the next release(s).
 
-* [ ] CIC downsampling filters TDM
+* [x] CIC downsampling filters TDM
 * [ ] CIC downsamplingfilter PAR->TDM
 * [ ] Package Writer
 * [ ] Sample and Hold
