@@ -6,7 +6,7 @@ Those are features to be targeted in the next release(s).
 * [x] CIC downsamplingfilter PAR->TDM
 * [x] Package Writer
 * [ ] Sample and Hold
-* [ ] Add section "timing" to entity list
+* [x] Add section "timing" to entity list
 * [x] Make string generics case-insensitive (everywhere)
 
 # Ongoing by Contributors
