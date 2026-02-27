@@ -3,11 +3,11 @@
 Those are features to be targeted in the next release(s).
 
 * [x] CIC downsampling filters TDM
-* [ ] CIC downsamplingfilter PAR->TDM
-* [ ] Package Writer
+* [x] CIC downsamplingfilter PAR->TDM
+* [x] Package Writer
 * [ ] Sample and Hold
 * [ ] Add section "timing" to entity list
-* [ ] Make string generics case-insensitive (everywhere)
+* [x] Make string generics case-insensitive (everywhere)
 
 # Ongoing by Contributors
 * Hash Table
