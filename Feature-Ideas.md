@@ -2,12 +2,8 @@
 
 Those are features to be targeted in the next release(s).
 
-* [x] CIC downsampling filters TDM
-* [x] CIC downsamplingfilter PAR->TDM
-* [x] Package Writer
+* [ ] NVC Coverate Simulation
 * [ ] Sample and Hold
-* [x] Add section "timing" to entity list
-* [x] Make string generics case-insensitive (everywhere)
 
 # Ongoing by Contributors
 * Hash Table
@@ -46,6 +42,7 @@ Those are features to be targeted in the next release(s).
 * [ ] Simplify RAM (VHDL-2008 related)
   * Shared function for initialization
   * Use unconstrained array type
+* [ ] Move DSP elements to olo_dsp (separating olo_fix, olo_dsp and olo_video)
 
 ## Marketing
 
