@@ -4,6 +4,8 @@ Those are features to be targeted in the next release(s).
 
 * [ ] NVC Coverate Simulation
 * [ ] Sample and Hold
+* [ ] FIR Filters
+* [ ] Add infos from NLnet inclusion meeting
 
 # Ongoing by Contributors
 * Hash Table
