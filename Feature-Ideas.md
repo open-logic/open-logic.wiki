@@ -4,8 +4,12 @@ Those are features to be targeted in the next release(s).
 
 * [ ] NVC Coverate Simulation
 * [ ] Sample and Hold
+  - Init value fixed-point (Real + Fmt) or Int or Vector
+  - Init value "Valid=1" or "Valid=0"
 * [ ] Complex Adder
 * [ ] Complex Multiplier
+  - Parallel I/Q
+  - TDM I/Q
 * [ ] Moving Average
 * [ ] Add infos from NLnet inclusion meeting
 
