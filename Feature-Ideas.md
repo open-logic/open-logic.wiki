@@ -3,14 +3,15 @@
 Those are features to be targeted in the next release(s).
 
 * [ ] NVC Coverate Simulation
-* [ ] Sample and Hold
+* [x] Sample and Hold
   - Init value fixed-point (Real + Fmt) or Int or Vector
   - Init value "Valid=1" or "Valid=0"
-* [ ] Complex Adder
+* [x] Complex Adder
 * [ ] Complex Multiplier
   - Parallel I/Q
   - TDM I/Q
-* [ ] Moving Average
+* [ ] Complex Mixer
+* [ ] Real to Complex Mixer
 * [ ] Add infos from NLnet inclusion meeting
 
 # Ongoing by Contributors
