@@ -68,6 +68,7 @@ Those are features to be targeted in the next release(s).
 ## Non backward compatible changes
 
 * Remove to01() and to01x() - replaced by VHDL-2008 ieee functions
+* Remove default widths from wconv and cc entities
 
 ## OKRs - H2/2025
 
