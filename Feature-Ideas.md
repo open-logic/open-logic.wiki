@@ -7,11 +7,13 @@ Those are features to be targeted in the next release(s).
   - Init value fixed-point (Real + Fmt) or Int or Vector
   - Init value "Valid=1" or "Valid=0"
 * [x] Complex Adder
-* [ ] Complex Multiplier
+* [x] Complex Multiplier
   - Parallel I/Q
   - TDM I/Q
-* [ ] Complex Mixer
-* [ ] Real to Complex Mixer
+  - Includes complex mixer
+* [x] Complex Mixer
+* [x] Multiply-accumulate
+  - Vendor independent DSP slice description
 * [ ] Add infos from NLnet inclusion meeting
 
 # Ongoing by Contributors
@@ -21,6 +23,9 @@ Those are features to be targeted in the next release(s).
 
 ## Entities
 
+* [ ] Real to Complex Mixer
+* [ ] complex to real mixer
+* [ ] Moving Average
 * [ ] Deficit RR arbiter (contribution rene)
 * Fixed Value(s) VC 
   * multiple constant olo_fix values from python to HDL through one file
