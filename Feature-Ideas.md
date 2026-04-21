@@ -3,6 +3,9 @@
 Those are features to be targeted in the next release(s).
 
 * [ ] NVC Coverate Simulation - ongoing but blocked
+* [x] Improved Packet Fifo
+  - Throughput optimization
+  - Maximum packet size
 * [x] Sample and Hold
   - Init value fixed-point (Real + Fmt) or Int or Vector
   - Init value "Valid=1" or "Valid=0"
@@ -14,7 +17,7 @@ Those are features to be targeted in the next release(s).
 * [x] Complex Mixer
 * [x] Multiply-accumulate
   - Vendor independent DSP slice description
-* [ ] Add infos from NLnet inclusion meeting
+* [x] Add infos from NLnet inclusion meeting
   - Code of Conduct ongoing (check copyright of [Rust Code of Conduct](https://rust-lang.org/policies/code-of-conduct/))
 
 # Ongoing by Contributors
