@@ -67,7 +67,8 @@ Those are features to be targeted in the next release(s).
 * Environment setup video
 
 ## Non backward compatible changes
-
+* Add N/M mode to strobe generator
+  * Non backward compatible because the mode (equidistant, fractional, approximate) would now be string for a clean interface
 * Remove to01() and to01x() - replaced by VHDL-2008 ieee functions
 * Remove default widths from wconv and cc entities
 
