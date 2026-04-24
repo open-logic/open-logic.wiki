@@ -1,3 +1,4 @@
+* [ ] Run claud doc checker
 * [ ] Prepare release branch
 * [ ] Check en_cl_fix submodule reference
   * Check if enlcustra/en_cl_fix contains updates and merge
