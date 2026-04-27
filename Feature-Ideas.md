@@ -3,6 +3,7 @@
 Those are features to be targeted in the next release(s).
 
 * [ ] NVC Coverate Simulation - ongoing but blocked
+* [ ] Disable vopt in Modelsim
 * [x] Improved Packet Fifo
   - Throughput optimization
   - Maximum packet size
