@@ -65,6 +65,8 @@ Those are features to be targeted in the next release(s).
   * Non backward compatible because the mode (equidistant, fractional, approximate) would now be string for a clean interface
 * Remove to01() and to01x() - replaced by VHDL-2008 ieee functions
 * Remove default widths from wconv and cc entities
+* Change generics for _olo_fix_madd_ to describe the operation as string "(A+C)xB+D" instead of having a number of separate generics
+* Remove the one needless pipeline stage from _olo_fix_cplx_mult_ (3 mulitplier option)
 
 ## OKRs - H2/2025
 
