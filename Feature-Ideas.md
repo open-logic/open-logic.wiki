@@ -3,34 +3,24 @@
 Those are features to be targeted in the next release(s).
 
 * [ ] NVC Coverate Simulation - ongoing but blocked
-* [ ] Disable vopt in Modelsim
-* [x] Improved Packet Fifo
-  - Throughput optimization
-  - Maximum packet size
-* [x] Sample and Hold
-  - Init value fixed-point (Real + Fmt) or Int or Vector
-  - Init value "Valid=1" or "Valid=0"
-* [x] Complex Adder
-* [x] Complex Multiplier
-  - Parallel I/Q
-  - TDM I/Q
-  - Includes complex mixer
-* [x] Complex Mixer
-* [x] Multiply-accumulate
-  - Vendor independent DSP slice description
-* [x] Add infos from NLnet inclusion meeting
-  - Code of Conduct ongoing (check copyright of [Rust Code of Conduct](https://rust-lang.org/policies/code-of-conduct/))
+  - Change required because data-file in different location with VUnit dev10
+* [ ] Real to Complex Mixer
+* [ ] complex to real mixer
+* [ ] Moving Average
+* [ ] FIR Serial
+* [ ] FIR Parallel
+* [ ] FIR Semi-Parallel
+
 
 # Ongoing by Contributors
 * Hash Table
+* Fault Tolerant SP RAM
 
 # Ideas
 
 ## Entities
 
-* [ ] Real to Complex Mixer
-* [ ] complex to real mixer
-* [ ] Moving Average
+
 * [ ] Deficit RR arbiter (contribution rene)
 * Fixed Value(s) VC 
   * multiple constant olo_fix values from python to HDL through one file
