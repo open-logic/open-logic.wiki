@@ -152,9 +152,58 @@ To make use of the variable, source it **in every step** before using local tool
 
 ### Tool Licenses
 
-Tool licenses are running on fixed NIC addresses. For every NIC address an ENI was created on AWS - those ENIs are then attached to the instance when it is created, so the licenses work. The licenses themselves are on the AMI image used for initializing the instance.
+Tool licenses are running on fixed NIC addresses. For every NIC address an ENI was created on AWS - those ENIs are then attached to the instance when it is created, so the licenses work. The licenses themselves are in an AWS S3 bucket and copied to the file-system by the $LOCAL_Tools script.
+
+ENI Interfaces:
 
 ![image](https://github.com/user-attachments/assets/0792935e-2744-4106-9301-f2da6b17467c)
+
+The S3 bucket is names: `olo-build-licenses-612153846898-eu-central-1-an`
+
+For allowing access, the following things are needed:
+
+**IAM role:** `olo-build-s3-iam`
+
+**IAM Policy:** `olo-build-s3-read-policy`
+
+```
+{
+    "Version": "2012-10-17",
+    "Statement": [
+        {
+            "Effect": "Allow",
+            "Action": [
+                "s3:GetObject",
+                "s3:ListBucket"
+            ],
+            "Resource": [
+                "arn:aws:s3:::olo-build-licenses-612153846898-eu-central-1-an",
+                "arn:aws:s3:::olo-build-licenses-612153846898-eu-central-1-an/*"
+            ]
+        }
+    ]
+}
+```
+
+**Inline policy** for the `olo-instance-control` IAM user
+
+```
+{
+	"Version": "2012-10-17",
+	"Statement": [
+		{
+			"Effect": "Allow",
+			"Action": "iam:PassRole",
+			"Resource": "arn:aws:iam::612153846898:role/olo-build-s3-iam"
+		}
+	]
+}
+```
+
+
+
+
+
 
 ### GitHub Workflows
 
