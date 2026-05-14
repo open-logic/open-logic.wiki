@@ -4,12 +4,13 @@ Those are features to be targeted in the next release(s).
 
 * [ ] NVC Coverate Simulation - ongoing but blocked
   - Change required because data-file in different location with VUnit dev10
-* [ ] Real to Complex Mixer
-* [ ] complex to real mixer
-* [ ] Moving Average
+* [x] Real to Complex Mixer
+* [x] complex to real mixer
+* [x] Moving Average
 * [ ] FIR Serial
 * [ ] FIR Parallel
 * [ ] FIR Semi-Parallel
+* [ ] Quantize all olo_fix inputs in python
 
 
 # Ongoing by Contributors
@@ -19,7 +20,6 @@ Those are features to be targeted in the next release(s).
 # Ideas
 
 ## Entities
-
 
 * [ ] Deficit RR arbiter (contribution rene)
 * Fixed Value(s) VC 
@@ -67,6 +67,7 @@ Those are features to be targeted in the next release(s).
 * Remove default widths from wconv and cc entities
 * Change generics for _olo_fix_madd_ to describe the operation as string "(A+C)xB+D" instead of having a number of separate generics
 * Remove the one needless pipeline stage from _olo_fix_cplx_mult_ (3 mulitplier option)
+* Split olo_fix int olo_dsp and olo_fix
 
 ## OKRs - H2/2025
 
