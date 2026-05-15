@@ -10,7 +10,7 @@ Those are features to be targeted in the next release(s).
 * [ ] FIR Serial
 * [ ] FIR Parallel
 * [ ] FIR Semi-Parallel
-* [ ] Quantize all olo_fix inputs in python
+* [x] Quantize all olo_fix inputs in python
 
 
 # Ongoing by Contributors
