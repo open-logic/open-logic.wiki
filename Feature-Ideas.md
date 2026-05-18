@@ -23,6 +23,7 @@ Those are features to be targeted in the next release(s).
 ## Entities
 
 * [ ] Deficit RR arbiter (contribution rene)
+* Macc Chain mapping two 16x16 mults to one agilex DSP slice
 * Fixed Value(s) VC 
   * multiple constant olo_fix values from python to HDL through one file
 * Full AXI slave 
