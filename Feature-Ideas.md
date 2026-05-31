@@ -26,6 +26,7 @@ Those are features to be targeted in the next release(s).
 * Macc Chain mapping two 16x16 mults to one agilex DSP slice
 * Fixed Value(s) VC 
   * multiple constant olo_fix values from python to HDL through one file
+* Package for reading olo_fix values through functions
 * Full AXI slave 
   * Shall it be sync (AXI / user clock the same) or async (different clocks)?
 * spi-slave to AXIlite-master bridge (also UART?)
