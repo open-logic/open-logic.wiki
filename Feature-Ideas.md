@@ -70,30 +70,4 @@ Those are features to be targeted in the next release(s).
 * Remove the one needless pipeline stage from _olo_fix_cplx_mult_ (3 mulitplier option)
 * Split olo_fix int olo_dsp and olo_fix
 
-## OKRs - H2/2025
-
-* Become a multi member project
-  * Have at least 3 regular contributors (with issues, fixes, code, reviews...)
-    * rene, tiago, ...
-  * Have at least 3 contributed entities
-    * arb_wrr, ...
-  * Answer PRs/Issues within 1 week
-    * ongoing
-* Enter DSP domain
-  * Have ported at least 10 PSI Fix entities
-    * not started
-  * Have a fixed point RD 
-    * not started
-  * Find at least 2 channels (e.g. linked-in groups) to communicated
-    * not started
-* Growth
-  * Support cologne chip
-    * kit doone - rd todo
-  * Have at least 1k GitHub stars
-    * onging
-  * At least 5 Reddit posts
-    * introduction post
-  * Found at least one financing source for 1k
-    * paused
-
 
