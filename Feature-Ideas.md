@@ -73,5 +73,5 @@ Those are features to be targeted in the next release(s).
 * Change generics for _olo_fix_madd_ to describe the operation as string "(A+C)xB+D" instead of having a number of separate generics
 * Remove the one needless pipeline stage from _olo_fix_cplx_mult_ (3 mulitplier option)
 * Split olo_fix int olo_dsp and olo_fix
-
+* Rename _RamStyle_g_ to _MemStyle_g_ to be RAM/ROM agnostic
 
