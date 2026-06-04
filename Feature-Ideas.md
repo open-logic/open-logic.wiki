@@ -12,7 +12,7 @@ Those are features to be targeted in the next release(s).
 * [ ] FIR Parallel
 * [ ] FIR Semi-Parallel
 * [x] Quantize all olo_fix inputs in python
-* [ ] Parameter Store
+* [x] Parameter Store
 
 
 # Ongoing by Contributors
