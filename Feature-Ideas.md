@@ -74,4 +74,5 @@ Those are features to be targeted in the next release(s).
 * Remove the one needless pipeline stage from _olo_fix_cplx_mult_ (3 mulitplier option)
 * Split olo_fix int olo_dsp and olo_fix
 * Rename _RamStyle_g_ to _MemStyle_g_ to be RAM/ROM agnostic
+* Document _RamStyle_g_ option (or now _MemStyle_g_) in a single place and reference to there
 
