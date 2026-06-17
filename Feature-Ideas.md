@@ -8,7 +8,7 @@ Those are features to be targeted in the next release(s).
 * [x] Real to Complex Mixer
 * [x] complex to real mixer
 * [x] Moving Average
-* [ ] FIR Serial
+* [x] FIR Serial
 * [ ] FIR Parallel
 * [ ] FIR Semi-Parallel
 * [x] Quantize all olo_fix inputs in python
