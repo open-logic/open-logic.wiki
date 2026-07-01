@@ -9,7 +9,7 @@ Those are features to be targeted in the next release(s).
 * [x] complex to real mixer
 * [x] Moving Average
 * [x] FIR Serial
-* [ ] FIR Parallel
+* [x] FIR Parallel
 * [ ] FIR Semi-Parallel
 * [x] Quantize all olo_fix inputs in python
 * [x] Parameter Store
