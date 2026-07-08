@@ -14,6 +14,7 @@
   * Review coverage report
   * Review RD builds
 * [ ] Merge to main (on GitHub through PR), commit message *RELEASE: x.y.z*
+  * NO SQUASH!
 * [ ] Set Tag *x.y.z*
 * [ ] Create release (on github, from tag)
 * [ ] Test fusesoc build 
