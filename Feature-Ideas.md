@@ -6,15 +6,8 @@ Those are features to be targeted in the next release(s).
   - Change required because data-file in different location with VUnit dev10
   - Test again with NVC 1.22
 * [ ] Confirm Yosys DPRAM inference now working
-* [x] Real to Complex Mixer
-* [x] complex to real mixer
-* [x] Moving Average
-* [x] FIR Serial
-* [x] FIR Parallel
+* [ ] fix_pkg - cleanup TB and reach 100% coverage
 * [ ] FIR Semi-Parallel
-* [x] Quantize all olo_fix inputs in python
-* [x] Parameter Store
-
 
 # Ongoing by Contributors
 * Hash Table
