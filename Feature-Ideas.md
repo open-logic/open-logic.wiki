@@ -7,6 +7,7 @@ Those are features to be targeted in the next release(s).
   - Test again with NVC 1.22
 * [ ] Confirm Yosys DPRAM inference now working
 * [ ] fix_pkg - cleanup TB and reach 100% coverage
+* [ ] Set timeout for all AWS jobs to 720 minutes
 * [ ] Add GenAI files (skills, instructions.md, etc.) to repo
 * [ ] FIR Semi-Parallel
 
