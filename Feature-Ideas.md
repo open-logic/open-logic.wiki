@@ -7,7 +7,7 @@ Those are features to be targeted in the next release(s).
   - Test again with NVC 1.22
 * [ ] Document Yosys DPRAM inference working for "same clock" TDP RAM
 * [ ] fix_pkg - cleanup TB and reach 100% coverage
-* [ ] Set timeout for all AWS jobs to 720 minutes
+* [x] Set timeout for all AWS jobs to 720 minutes
 * [ ] Add complex mixer to EntityList (reference to cplx mult)
 * [ ] Add GenAI files (skills, instructions.md, etc.) to repo
 * [ ] FIR Semi-Parallel
