@@ -5,12 +5,13 @@ Those are features to be targeted in the next release(s).
 * [ ] NVC Coverate Simulation - ongoing but blocked
   - Change required because data-file in different location with VUnit dev10
   - Test again with NVC 1.22
-* [ ] Document Yosys DPRAM inference working for "same clock" TDP RAM
+* [x] Document Yosys DPRAM inference working for "same clock" TDP RAM
 * [ ] fix_pkg - cleanup TB and reach 100% coverage
 * [x] Set timeout for all AWS jobs to 720 minutes
 * [x] Add complex mixer to EntityList (reference to cplx mult)
 * [ ] Add GenAI files (skills, instructions.md, etc.) to repo
 * [ ] FIR Semi-Parallel
+* [ ] FIR Parallel
 
 # Ongoing by Contributors
 * Hash Table
