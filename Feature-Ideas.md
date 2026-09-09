@@ -21,6 +21,7 @@ Those are features to be targeted in the next release(s).
 
 ## Entities
 
+* Parallel CRC
 * [ ] Deficit RR arbiter (contribution rene)
 * Macc Chain mapping two 16x16 mults to one agilex DSP slice
 * Fixed Value(s) VC 
