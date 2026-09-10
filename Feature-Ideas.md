@@ -16,7 +16,7 @@ Those are features to be targeted in the next release(s).
 * [ ] Lin approx sqrt
 * [ ] Lin qpprox inv
 * [ ] Lin approx log2
-* [ ] FIR Semi-Parallel
+* [x] FIR Semi-Parallel
 * [ ] FIR Parallel
 
 # Ongoing by Contributors
