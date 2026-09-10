@@ -10,7 +10,7 @@ Those are features to be targeted in the next release(s).
 * [x] Set timeout for all AWS jobs to 720 minutes
 * [x] Add complex mixer to EntityList (reference to cplx mult)
 * [ ] Add GenAI files (skills, instructions.md, etc.) to repo
-* [ ] Lin approx general
+* [x] Lin approx custom
 * [ ] Lin approx sin
 * [ ] DDS
 * [ ] Lin approx sqrt
