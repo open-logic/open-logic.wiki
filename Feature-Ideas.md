@@ -18,6 +18,7 @@ Those are features to be targeted in the next release(s).
 * [ ] Lin approx log2
 * [x] FIR Semi-Parallel
 * [ ] FIR Parallel
+* [ ] Check inv timing 64 not FB related + check first-bit-enc
 
 # Ongoing by Contributors
 * Hash Table
