@@ -12,13 +12,13 @@ Those are features to be targeted in the next release(s).
 * [x] Add GenAI files (skills, instructions.md, etc.) to repo
 * [x] Lin approx custom
 * [x] Lin approx sin
-* [ ] DDS
-* [ ] Lin approx sqrt
+* [x] Lin approx sqrt
 * [x] Lin qpprox inv
-* [ ] Lin approx log2
 * [x] FIR Semi-Parallel
+* [ ] olo-ft area
+* [ ] Lin approx log2
+* [ ] DDS
 * [ ] FIR Parallel
-* [ ] Check inv timing 64 not FB related + check first-bit-enc
 
 # Ongoing by Contributors
 * Hash Table
