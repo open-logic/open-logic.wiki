@@ -19,6 +19,7 @@ Those are features to be targeted in the next release(s).
 * [ ] Lin approx log2
 * [ ] DDS
 * [ ] FIR Parallel
+* [ ] Breakup main instructions.md into skills (e.g. for HDL, for arch-figures, etc)
 
 # Ongoing by Contributors
 * Hash Table
