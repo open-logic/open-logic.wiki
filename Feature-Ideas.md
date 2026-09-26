@@ -16,6 +16,7 @@ Those are features to be targeted in the next release(s).
 * [x] Lin qpprox inv
 * [x] FIR Semi-Parallel
 * [ ] olo-ft area
+* [ ] add "project" to synthesis test artefacts (for debugging)
 * [ ] Lin approx log2
 * [ ] DDS
 * [ ] FIR Parallel
