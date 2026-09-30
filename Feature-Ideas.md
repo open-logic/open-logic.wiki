@@ -20,6 +20,7 @@ Those are features to be targeted in the next release(s).
 * [ ] DDS
 * [ ] FIR Parallel
 * [ ] Breakup main instructions.md into skills (e.g. for HDL, for arch-figures, etc)
+* [ ] Add FT to instructions.md (probably generally update it)
 
 # Ongoing by Contributors
 * Hash Table
