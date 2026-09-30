@@ -59,6 +59,16 @@ To find the exact name of the service, use:
 systemctl list-units --type=service | grep actions.runner
 ```
 
+Sometimes jobs are not picked up due to the runner being outdated. In that case, update the runner on the EC2 instance and create a new AMI.
+
+```shell
+cd ~/actions-runner
+sudo ./svc.sh stop
+curl -LO https://github.com/actions/runner/releases/download/v2.337.0/actions-runner-linux-x64-2.337.0.tar.gz
+tar xzf actions-runner-linux-x64-2.337.0.tar.gz
+sudo ./svc.sh start
+```
+
 ### Automatic Shutdown
 
 Shutting the AWS instance down from GitHub does not make much sense. There could be multiple jobs queued, if the instance is shut down after the first one completed other jobs may be interrupted in the middle.
