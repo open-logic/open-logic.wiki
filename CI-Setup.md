@@ -69,6 +69,43 @@ tar xzf actions-runner-linux-x64-2.337.0.tar.gz
 sudo ./svc.sh start
 ```
 
+I script was installed to always update to the latest GitHub actions runner version after boot:
+
+```shell
+#!/bin/bash
+set -euo pipefail
+DIR=/home/ubuntu/actions-runner      # adjust
+ARCH=linux-x64                       # adjust
+cd "$DIR"
+
+LATEST=$(curl -fsSLo /dev/null -w '%{url_effective}' \
+  https://github.com/actions/runner/releases/latest | sed 's#.*/v##')
+CURRENT=$(cat .installed-version 2>/dev/null || echo none)
+
+if [ "$LATEST" != "$CURRENT" ]; then
+  curl -fsSLo /tmp/runner.tgz \
+    "https://github.com/actions/runner/releases/download/v${LATEST}/actions-runner-${ARCH}-${LATEST}.tar.gz"
+  tar xzf /tmp/runner.tgz -C "$DIR"
+  rm -f /tmp/runner.tgz
+  echo "$LATEST" > .installed-version
+fi
+```
+
+It's then hooked up to run before start of the setvice:
+
+```shell
+sudo chmod +x /usr/local/bin/runner-update.sh
+
+systemctl list-units 'actions.runner.*'
+
+sudo systemctl edit actions.runner.open-logic-open-logic.aws-runner.service
+
+# In the service file
+
+[Service]
+ExecStartPre=-/usr/local/bin/runner-update.sh
+```
+
 ### Automatic Shutdown
 
 Shutting the AWS instance down from GitHub does not make much sense. There could be multiple jobs queued, if the instance is shut down after the first one completed other jobs may be interrupted in the middle.
