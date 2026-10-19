@@ -103,10 +103,12 @@ sudo systemctl edit actions.runner.open-logic-open-logic.aws-runner.service
 # In the service file
 
 [Service]
+ExecStartPre=
 ExecStartPre=-/usr/local/bin/runner-update.sh
 
 # Required to only start service after network is online
 [Unit]
+TimeoutStartSec=300
 Wants=network-online.target
 After=network-online.target
 ```
