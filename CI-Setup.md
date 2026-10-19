@@ -83,7 +83,7 @@ LATEST=$(curl -fsSLo /dev/null -w '%{url_effective}' \
 CURRENT=$(cat .installed-version 2>/dev/null || echo none)
 
 if [ "$LATEST" != "$CURRENT" ]; then
-  curl -fsSLo /tmp/runner.tgz \
+  curl -fsSLo /tmp/runner.tgz --max-time 10\
     "https://github.com/actions/runner/releases/download/v${LATEST}/actions-runner-${ARCH}-${LATEST}.tar.gz"
   tar xzf /tmp/runner.tgz -C "$DIR"
   rm -f /tmp/runner.tgz
