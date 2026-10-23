@@ -5,22 +5,12 @@ Those are features to be targeted in the next release(s).
 * [ ] NVC Coverate Simulation - ongoing but blocked
   - Change required because data-file in different location with VUnit dev10
   - Test again with NVC 1.22
-* [x] Document Yosys DPRAM inference working for "same clock" TDP RAM
-* [x] fix_pkg - cleanup TB and reach 100% coverage
-* [x] Set timeout for all AWS jobs to 720 minutes
-* [x] Add complex mixer to EntityList (reference to cplx mult)
-* [x] Add GenAI files (skills, instructions.md, etc.) to repo
-* [x] Lin approx custom
-* [x] Lin approx sin
-* [x] Lin approx sqrt
-* [x] Lin qpprox inv
-* [x] FIR Semi-Parallel
-* [x] olo-ft area
 * [ ] Lin approx log2
 * [ ] DDS
 * [ ] FIR Parallel
 * [ ] Breakup main instructions.md into skills (e.g. for HDL, for arch-figures, etc)
 * [ ] Add FT to instructions.md (probably generally update it)
+* [ ] Add "non-vunit" option to lin-approx-tb-generator (and do video)
 
 # Ongoing by Contributors
 * Hash Table
