@@ -8,7 +8,7 @@ Those are features to be targeted in the next release(s).
 * [x] Lin approx log2
 * [x] DDS
 * [x] FIR Parallel
-* [ ] Symmetric FIR Parallel
+* [x] Symmetric FIR Parallel
 * [ ] CIC Interpolator (tdm in, parallel out)
 * [ ] Breakup main instructions.md into skills (e.g. for HDL, for arch-figures, etc)
 * [ ] Add FT to instructions.md (probably generally update it)
