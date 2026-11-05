@@ -12,7 +12,7 @@ Those are features to be targeted in the next release(s).
 * [ ] CIC Interpolator (tdm in, parallel out)
 * [ ] Breakup main instructions.md into skills (e.g. for HDL, for arch-figures, etc)
 * [ ] Add FT to instructions.md (probably generally update it)
-* [ ] Add "non-vunit" option to lin-approx-tb-generator (and do video)
+* [x] Add "non-vunit" option to lin-approx-tb-generator (and do video)
 
 # Ongoing by Contributors
 * Hash Table
