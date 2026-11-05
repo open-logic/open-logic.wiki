@@ -5,9 +5,11 @@ Those are features to be targeted in the next release(s).
 * [ ] NVC Coverate Simulation - ongoing but blocked
   - Change required because data-file in different location with VUnit dev10
   - Test again with NVC 1.22
-* [ ] Lin approx log2
-* [ ] DDS
-* [ ] FIR Parallel
+* [x] Lin approx log2
+* [x] DDS
+* [x] FIR Parallel
+* [ ] Symmetric FIR Parallel
+* [ ] CIC Interpolator (tdm in, parallel out)
 * [ ] Breakup main instructions.md into skills (e.g. for HDL, for arch-figures, etc)
 * [ ] Add FT to instructions.md (probably generally update it)
 * [ ] Add "non-vunit" option to lin-approx-tb-generator (and do video)
