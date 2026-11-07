@@ -2,7 +2,7 @@
 
 Those are features to be targeted in the next release(s).
 
-* [ ] NVC Coverate Simulation - ongoing but blocked
+* [x] NVC Coverate Simulation - ongoing but blocked
   - Change required because data-file in different location with VUnit dev10
   - Test again with NVC 1.22
 * [x] Lin approx log2
@@ -41,6 +41,11 @@ Those are features to be targeted in the next release(s).
   * *PACKET_BEATS* - same as *BLOCK* but completing the last packet (and carry over the additional beats to the counter for the next period?)
 
 ## Tooling/Infrastructure
+* [ ] Retest NVC Coverage after the bugs below are fixed:
+  * https://github.com/nickg/nvc/issues/1742
+  * https://github.com/nickg/nvc/issues/1743
+  * https://github.com/nickg/nvc/issues/1744
+  * https://github.com/nickg/nvc/issues/1745
 * Check for combinatorial loopy in CI synthesis
 * Linting update (upon release > 3.27)
   * Try making function/procedure arguments indented one level more (requires open-brace for function/procedure indent control)
