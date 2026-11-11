@@ -81,4 +81,5 @@ Those are features to be targeted in the next release(s).
 * Rename _RamStyle_g_ to _MemStyle_g_ to be RAM/ROM agnostic
 * Document _RamStyle_g_ option (or now _MemStyle_g_) in a single place and reference to there
 * Remove "Sat" option from olo_fix_sin (because the output format never saturates)
+* olo_base_arb_wrr -> Rename *Weights* to *In_Weights* (it is handshaked9
 
